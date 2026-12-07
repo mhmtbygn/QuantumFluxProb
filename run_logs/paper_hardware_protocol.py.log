@@ -1,0 +1,4 @@
+ideal {'delta=0.0': 0.0, 'delta=1.0': 0.24601672423161222}
+compilation {'heavy-hex (27 qubits)': {'cx': 26, 'depth': 83, 'two_qubit_depth': 18, 'total_ops': 190}, 'linear chain': {'cx': 26, 'depth': 83, 'two_qubit_depth': 18, 'total_ops': 190}, 'all-to-all': {'cx': 26, 'depth': 83, 'two_qubit_depth': 18, 'total_ops': 190}}
+generic moderate (p1=1e-3, p2=1e-2, readout 2e-2) {'delta=0.0': {'TVD_postselected': 2.815753823106476e-05, 'kept_fraction': 0.7333317694046948, 'shots_for_3sigma': 11351497153}, 'delta=1.0': {'TVD_postselected': 0.2388426916962209, 'kept_fraction': 0.7211608928016014, 'shots_for_3sigma': 158}}
+generic low (p1=2e-4, p2=3e-3, readout 1e-2) {'delta=0.0': {'TVD_postselected': 2.175583686751803e-06, 'kept_fraction': 0.8908709161342873, 'shots_for_3sigma': 1901476323476}, 'delta=1.0': {'TVD_postselected': 0.24445210382475874, 'kept_fraction': 0.88650423847797, 'shots_for_3sigma': 151}}

@@ -1,0 +1,55 @@
+{
+  "source": "independent QASM interpreter; simulated only",
+  "independent_noiseless_probability_max_error": 2.6978419498391304e-14,
+  "repetitions": 100,
+  "records": [
+    {
+      "scenario": "noiseless",
+      "p1": 0,
+      "p2_per_qubit": 0,
+      "amplitude_damping_per_gate_qubit": 0,
+      "readout_flip": 0,
+      "shots": 50000,
+      "bias_pct": 3.915543179268989e-12,
+      "mean_relative_rmse_pct": 1.4030906999851047,
+      "std_relative_rmse_pct": 0.40935190208181227,
+      "mean_single_excitation_prob": 0.9999999999999997
+    },
+    {
+      "scenario": "low",
+      "p1": 0.0001,
+      "p2_per_qubit": 0.0005,
+      "amplitude_damping_per_gate_qubit": 5e-05,
+      "readout_flip": 0.01,
+      "shots": 50000,
+      "bias_pct": 14.743378598366402,
+      "mean_relative_rmse_pct": 14.86463546855031,
+      "std_relative_rmse_pct": 0.6175917669313118,
+      "mean_single_excitation_prob": 0.832497227918195
+    },
+    {
+      "scenario": "moderate",
+      "p1": 0.0005,
+      "p2_per_qubit": 0.002,
+      "amplitude_damping_per_gate_qubit": 0.0002,
+      "readout_flip": 0.02,
+      "shots": 50000,
+      "bias_pct": 46.03101345487428,
+      "mean_relative_rmse_pct": 46.08642712088104,
+      "std_relative_rmse_pct": 0.6770546266348425,
+      "mean_single_excitation_prob": 0.5591249552703225
+    },
+    {
+      "scenario": "high",
+      "p1": 0.001,
+      "p2_per_qubit": 0.005,
+      "amplitude_damping_per_gate_qubit": 0.0005,
+      "readout_flip": 0.03,
+      "shots": 50000,
+      "bias_pct": 75.78278205288727,
+      "mean_relative_rmse_pct": 75.67603300388446,
+      "std_relative_rmse_pct": 0.7530969227892532,
+      "mean_single_excitation_prob": 0.37464140856541944
+    }
+  ]
+}

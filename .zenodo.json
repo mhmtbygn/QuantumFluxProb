@@ -1,0 +1,38 @@
+{
+  "title": "QuantumFluxProb: code, exact and certified computations and simulated benchmarks for permanent quantum invisibility in site populations",
+  "upload_type": "software",
+  "version": "6.1.0",
+  "creators": [
+    {
+      "name": "Tuncer, Türker"
+    },
+    {
+      "name": "Dogan, Sengul"
+    },
+    {
+      "name": "Baygin, Mehmet"
+    },
+    {
+      "name": "Doğru, Mahmut"
+    }
+  ],
+  "description": "Python code reproducing all theorem checks, exact and ball-arithmetic certificates, simulated benchmarks and figures of the manuscript 'Permanent quantum invisibility in site populations and its removal by diagonal control'. Simulation only; no hardware data. Version 6.1.0 corrects the robust certificate (Theorem A.26), adds explicit product rounding and a certified lower bound to the joint-leakage certificate, shares one compiled evolution block in the six-qubit witness circuits, calibrates the witness decision rule and adds exact checks of the minimal families and pair ranks.",
+  "keywords": [
+    "quantum tomography",
+    "quantum simulation",
+    "observability",
+    "arboricity",
+    "phase cycling",
+    "free fermions",
+    "Krylov subspaces",
+    "verified numerics"
+  ],
+  "license": "MIT",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mhmtbygn/QuantumFluxProb",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ]
+}

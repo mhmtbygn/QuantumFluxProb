@@ -1,0 +1,11 @@
+Path-70 L 1 S 9 smin>=0.1042 |P|<=8.22e-03 leak<=0.85677 (fixedN 0.85677, FW lower 0.76630 / 0.76630) leakgain<=2.90e-01 per-edge(1e4) 1.09497 6s
+Path-70 L 2 S 9 smin>=0.3506 |P|<=2.36e-05 leak<=0.06205 (fixedN 0.06205, FW lower 0.05706 / 0.05706) leakgain<=2.10e-02 per-edge(1e4) 0.08925 11s
+Path-70 L 3 S 25 smin>=0.5844 |P|<=2.31e-05 leak<=0.00905 (fixedN 0.00905, FW lower 0.00857 / 0.00857) leakgain<=3.06e-03 per-edge(1e4) 0.07533 17s
+Path-70 Gradient D-optimal local phases (L-BFGS, best of 5 starts in obj ffpc -503.386 -> -503.386 smin>=0.5844 leak<=0.0091 per-edge(1e4) 0.07533 runs [-503.386, -501.545, -501.673, -501.615, -501.57] grad ffpc 3.31e-15 random 9.46e+00
+Path-70 Gradient D-optimal local phases (L-BFGS, best of 4 random st obj ffpc -503.386 -> -501.673 smin>=0.5786 leak<=0.0922 per-edge(1e4) 0.08455 runs [-503.386, -501.545, -501.673, -501.615, -501.57] grad ffpc 3.31e-15 random 9.46e+00
+Path-70 Gradient A-optimal local phases (L-BFGS, best of 5 starts in obj ffpc 398.519 -> 398.519 smin>=0.5844 leak<=0.0091 per-edge(1e4) 0.07533 runs [398.519, 401.132, 401.17, 401.197, 401.071] grad ffpc 7.28e-15 random 4.38e+01
+Path-70 Gradient A-optimal local phases (L-BFGS, best of 4 random st obj ffpc 398.519 -> 401.071 smin>=0.5828 leak<=0.1018 per-edge(1e4) 0.08799 runs [398.519, 401.132, 401.17, 401.197, 401.071] grad ffpc 7.28e-15 random 4.38e+01
+Path-70 L 4 S 25 smin>=0.1794 |P|<=2.23e-05 leak<=0.00099 (fixedN 0.00099, FW lower 0.00092 / 0.00092) leakgain<=3.35e-04 per-edge(1e4) 0.07089 181s
+Path-70 L 5 S 49 smin>=0.0538 |P|<=2.27e-05 leak<=0.00009 (fixedN 0.00009, FW lower 0.00008 / 0.00008) leakgain<=2.98e-05 per-edge(1e4) 0.07069 188s
+Square-8x8 L 3 S 81 smin>=0.3534 |P|<=8.61e-05 leak<=0.01529 (fixedN 0.01529, FW lower 0.01274 / 0.01274) leakgain<=5.41e-03 per-edge(1e4) 0.15925 11s
+adaptive {'1000': (5, 0.22353), '10000': (5, 0.07069), '50000': (5, 0.03163)}

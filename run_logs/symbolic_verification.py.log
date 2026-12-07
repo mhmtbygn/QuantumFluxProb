@@ -1,0 +1,9 @@
+S1, S2: quench and kick identities verified symbolically
+S3: Theorem 1 and Lemma 1 verified symbolically
+S3b: Lemma 2 verified numerically
+S4: distance theorem verified exactly on 216 triples
+S5: caging and quench lifting verified exactly
+S6: vertex-addition witnesses verified
+S7: join-step witnesses full rank (K: N=1..10, J: odd N=1..15)
+S8: pure-state identities, counterexample and exceptional pair verified
+S9: light-cone bound holds on all tested triples

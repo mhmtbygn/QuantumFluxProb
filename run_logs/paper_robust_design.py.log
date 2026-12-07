@@ -1,0 +1,28 @@
+{'scenario': 'ideal controls', 'eta': np.float64(0.0), 'model_term_norm': 1e-300, 'readout_term_norm': 1e-300, 'robust_total_norm': 0.6257640143037523, 'robust_per_edge': 0.07533313469233269}
+{'scenario': 'eps_H = 0.001', 'eta': np.float64(0.0005499999999999999), 'model_term_norm': 0.009507944749882037, 'readout_term_norm': 1e-300, 'robust_total_norm': 0.6352719590536343, 'robust_per_edge': 0.07647775673213959}
+{'scenario': 'eps_H = 0.01', 'eta': np.float64(0.0055), 'model_term_norm': 0.09531470443572233, 'readout_term_norm': 1e-300, 'robust_total_norm': 0.7210787187394746, 'robust_per_edge': 0.08680767669744509}
+{'scenario': 'eps_H = 0.01, phase 0.02 rad, jitter 1%, readout 0.002', 'eta': np.float64(0.036633413200758316), 'model_term_norm': 0.6447105822993987, 'readout_term_norm': 0.02444103219901299, 'robust_total_norm': 1.2949156288021642, 'robust_per_edge': 0.15588952264744374}
+{'scenario': 'eps_H = 0.03, phase 0.05 rad, jitter 3%, readout 0.005', 'eta': np.float64(0.09990023960227495), 'model_term_norm': 1.812757633587169, 'readout_term_norm': 0.061102580497532484, 'robust_total_norm': 2.4996242283884547, 'robust_per_edge': 0.3009193951284017}
+validation max ratio 0.06116377924095559 True
+allocation {'copies': 10000, 'uniform_hoeffding': 0.6165162429313055, 'optimal_hoeffding': 0.6165162185586683, 'reduction_pct': 3.953283855828715e-06, 'max_over_min_share': 1.001146379696665}
+scan {'time': 0.3, 'lam': 1e-06, 'sigma_min_cert': 0.12656603428058202, 'joint_leak': 0.000596553203499019, 'ridge': 0.00016792203189507806, 'per_edge_1e4': 0.10545921184978488}
+scan {'time': 0.3, 'lam': 1e-05, 'sigma_min_cert': 0.12656603428058202, 'joint_leak': 0.0006043782240832343, 'ridge': 0.0016568217747977398, 'per_edge_1e4': 0.10532570554667874}
+scan {'time': 0.3, 'lam': 0.0001, 'sigma_min_cert': 0.12656603428058202, 'joint_leak': 0.0006722972740992039, 'ridge': 0.014632103411963698, 'per_edge_1e4': 0.10417320543038706}
+scan {'time': 0.45, 'lam': 1e-06, 'sigma_min_cert': 0.39208377294560703, 'joint_leak': 0.003514696161887739, 'ridge': 3.375886172531965e-05, 'per_edge_1e4': 0.08082264646481487}
+scan {'time': 0.45, 'lam': 1e-05, 'sigma_min_cert': 0.39208377294560703, 'joint_leak': 0.0035176262487521307, 'ridge': 0.0003372545279010556, 'per_edge_1e4': 0.08084171928030312}
+scan {'time': 0.45, 'lam': 0.0001, 'sigma_min_cert': 0.39208377294560703, 'joint_leak': 0.0035464609540782873, 'ridge': 0.003339783054627218, 'per_edge_1e4': 0.08103108185962955}
+scan {'time': 0.5499999999999999, 'lam': 1e-06, 'sigma_min_cert': 0.5843856712223298, 'joint_leak': 0.009053201429046299, 'ridge': 1.9355075490928026e-05, 'per_edge_1e4': 0.07531594443415619}
+scan {'time': 0.5499999999999999, 'lam': 1e-05, 'sigma_min_cert': 0.5843856712223298, 'joint_leak': 0.009054240320856763, 'ridge': 0.00019353104635969282, 'per_edge_1e4': 0.07533313469233265}
+scan {'time': 0.5499999999999999, 'lam': 0.0001, 'sigma_min_cert': 0.5843856712223298, 'joint_leak': 0.009064560876925087, 'ridge': 0.0019333934721345444, 'per_edge_1e4': 0.0755049504786114}
+scan {'time': 0.7, 'lam': 1e-06, 'sigma_min_cert': 0.027103219072201225, 'joint_leak': 0.03179837987807196, 'ridge': 2.0945913228279016e-05, 'per_edge_1e4': 0.08891340089555617}
+scan {'time': 0.7, 'lam': 1e-05, 'sigma_min_cert': 0.027103219072201225, 'joint_leak': 0.03179578059099116, 'ridge': 0.0002094506860091234, 'per_edge_1e4': 0.08893362587477585}
+scan {'time': 0.7, 'lam': 0.0001, 'sigma_min_cert': 0.027103219072201225, 'joint_leak': 0.03176983109346265, 'ridge': 0.0020937109213070098, 'per_edge_1e4': 0.08913579807903285}
+scan {'time': 0.85, 'lam': 1e-06, 'sigma_min_cert': 0.06546685600120049, 'joint_leak': 0.10435661520946328, 'ridge': 3.8706564794942245e-05, 'per_edge_1e4': 0.1379156387682868}
+scan {'time': 0.85, 'lam': 1e-05, 'sigma_min_cert': 0.06546685600120049, 'joint_leak': 0.1043425542921538, 'ridge': 0.0003870369607013797, 'per_edge_1e4': 0.1379502671082259}
+scan {'time': 0.85, 'lam': 0.0001, 'sigma_min_cert': 0.06546685600120049, 'joint_leak': 0.10420212640711325, 'ridge': 0.0038675664438351186, 'per_edge_1e4': 0.13829627994785515}
+scan {'time': 1.0, 'lam': 1e-06, 'sigma_min_cert': 0.045575016963211624, 'joint_leak': 0.3485568508809167, 'ridge': 0.00011188634265445061, 'per_edge_1e4': 0.2569915494587532}
+scan {'time': 1.0, 'lam': 1e-05, 'sigma_min_cert': 0.045575016963211624, 'joint_leak': 0.34846876282833145, 'ridge': 0.0011186757124442438, 'per_edge_1e4': 0.2570795455114259}
+scan {'time': 1.0, 'lam': 0.0001, 'sigma_min_cert': 0.045575016963211624, 'joint_leak': 0.34758976664211366, 'ridge': 0.011168107564182395, 'per_edge_1e4': 0.25795785321549963}
+leak tightening {'previous_upper': 0.009054240320856763, 'knapsack_upper_any_state': 0.009050079776288354, 'knapsack_upper_fixed_N': 0.009050079776288354, 'rho': 1.0000010000214499, 'sigma_min_U': 0.9999994999995218, 'explicit_state_lower': 0.00857496469874712, 'new_gap_pct': 5.540723422577498, 'multistart_runs': 560, 'multistart_lower': np.float64(0.008577735040369296), 'final_gap_pct': np.float64(5.506637051576746)}
+fisher SparseFFPC {'mean_edge_crb_per_copy': 0.029942594201885497, 'qcrb_per_copy': 0.007142857142857143, 'mean_efficiency_qcrb_over_crb': 0.23904095479455317, 'mean_ridge_variance_per_copy': 0.029941228847524096, 'ridge_variance_over_crb': 0.999954482591925}
+fisher Random local phases (A-optimal of 10) {'mean_edge_crb_per_copy': 0.043463076457573586, 'qcrb_per_copy': 0.007142857142857143, 'mean_efficiency_qcrb_over_crb': 0.17166543282539892, 'mean_ridge_variance_per_copy': 0.04344264591308362, 'ridge_variance_over_crb': 0.9995579798847078}

@@ -1,0 +1,15 @@
+max clique of grid^3: 8
+GF(9) ordered-pair frequencies distinct: 72
+GF(9) design: settings 81 rank 1172 / 1172 cond 25.5
+  A thermal beta=0.5, boosted                      rel 13.48% abs 0.0146 leak 0.00%
+  A thermal beta=2, boosted                        rel 7.23% abs 0.0144 leak 0.02%
+  A thermal beta=10, boosted                       rel 6.59% abs 0.0144 leak 0.05%
+  A thermal beta=2, equilibrium (J=0)              rel 7.23% abs 0.0144 leak 0.02%
+  B Slater ground state, phase-imprinted           rel 6.56% abs 0.0144 leak 0.06%
+  B Slater ground state (J=0)                      rel 6.55% abs 0.0144 leak 0.05%
+  C Haar-random Slater (dense long range)          rel 23.06% abs 0.0147 leak 0.30%
+  C long-range dimers mixed with local thermal     rel 14.64% abs 0.0146 leak 0.02%
+  D disordered ground state W=1                    rel 6.64% abs 0.0144 leak 0.05%
+  D disordered ground state W=8                    rel 8.32% abs 0.0137 leak 0.03%
+  F weak coherence (thermal beta=0.1, boosted)     rel 59.07% abs 0.0147 leak 0.00%
+  R archived synthetic generator                   rel 11.02% abs 0.0146 leak 0.01%

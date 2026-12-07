@@ -1,0 +1,6 @@
+[1] Table 1: 39 certificates verified exactly
+[2] K4 matrices of equations (102)-(103) reproduced, rank 6
+[3] atlas: 995 connected graphs (N<=7) certified for K and J; 319 of them not covered by the degeneracy theorem
+[4] complete-graph current certificates verified for N = [9, 10, 11, 12, 13, 14, 15, 16]
+[5] quench-current certificates: 21 named graphs and 995 atlas graphs
+[6] orientation and global-phase invariance confirmed

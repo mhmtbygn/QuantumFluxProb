@@ -1,0 +1,194 @@
+[
+ {
+  "L": 1,
+  "colours": 2,
+  "prime": 3,
+  "settings": 9,
+  "rank": 208,
+  "columns": 208,
+  "identifiable": true,
+  "sigma_min": 0.1042188221190521,
+  "cond": 28.785587276864586,
+  "B Slater ground state, phase-imprinted": {
+   "rel10k": 4.118098708472273,
+   "leak": 2.0470421481216534,
+   "ridge": 0.3517303946672853
+  },
+  "W_AN": 0.2896413136110162,
+  "R archived synthetic generator": {
+   "rel10k": 12.993406575928557,
+   "leak": 0.4491042866199384,
+   "ridge": 0.10598388856288551
+  },
+  "C Haar-random Slater (dense long range)": {
+   "rel10k": 57.50471842812289,
+   "leak": 18.505847883480737,
+   "ridge": 0.08049110317002633
+  },
+  "D disordered ground state W=8": {
+   "rel10k": 5.6952056007536385,
+   "leak": 3.4963894907296416,
+   "ridge": 0.19847038062053868
+  }
+ },
+ {
+  "L": 2,
+  "colours": 3,
+  "prime": 3,
+  "settings": 9,
+  "rank": 344,
+  "columns": 344,
+  "identifiable": true,
+  "sigma_min": 0.350644236534913,
+  "cond": 8.55568033755859,
+  "B Slater ground state, phase-imprinted": {
+   "rel10k": 3.144109379054437,
+   "leak": 0.1913452049406316,
+   "ridge": 0.0021950142440809325
+  },
+  "W_AN": 0.020975486414628937,
+  "R archived synthetic generator": {
+   "rel10k": 4.995451293196485,
+   "leak": 0.04355387162356441,
+   "ridge": 0.002158237392822338
+  },
+  "C Haar-random Slater (dense long range)": {
+   "rel10k": 17.896513843950757,
+   "leak": 1.7017135317356884,
+   "ridge": 0.002312481525407997
+  },
+  "D disordered ground state W=8": {
+   "rel10k": 4.96964990409466,
+   "leak": 0.19301324613080575,
+   "ridge": 0.0022045081556061816
+  }
+ },
+ {
+  "L": 3,
+  "colours": 4,
+  "prime": 5,
+  "settings": 25,
+  "rank": 478,
+  "columns": 478,
+  "identifiable": true,
+  "sigma_min": 0.5844070608915216,
+  "cond": 8.555680337558604,
+  "B Slater ground state, phase-imprinted": {
+   "rel10k": 3.118954557092871,
+   "leak": 0.060918445286223644,
+   "ridge": 0.002234293595845548
+  },
+  "W_AN": 0.0030608903605020953,
+  "R archived synthetic generator": {
+   "rel10k": 4.941300147750914,
+   "leak": 0.006063167878448772,
+   "ridge": 0.002098417973371709
+  },
+  "C Haar-random Slater (dense long range)": {
+   "rel10k": 17.57212152432581,
+   "leak": 0.21687091540360795,
+   "ridge": 0.002198907744658255
+  },
+  "D disordered ground state W=8": {
+   "rel10k": 4.9695521910137455,
+   "leak": 0.028649805104287808,
+   "ridge": 0.0020993233283829278
+  }
+ },
+ {
+  "L": 4,
+  "colours": 5,
+  "prime": 5,
+  "settings": 25,
+  "rank": 610,
+  "columns": 610,
+  "identifiable": true,
+  "sigma_min": 0.17946459846191318,
+  "cond": 27.860647965404283,
+  "B Slater ground state, phase-imprinted": {
+   "rel10k": 3.1107112259876915,
+   "leak": 3.990686694587336e-05,
+   "ridge": 0.0020818687742694885
+  },
+  "W_AN": 0.00033548575442175174,
+  "R archived synthetic generator": {
+   "rel10k": 4.934502115545781,
+   "leak": 0.0006282854779790229,
+   "ridge": 0.002090155760276951
+  },
+  "C Haar-random Slater (dense long range)": {
+   "rel10k": 17.544497843388324,
+   "leak": 0.023322775934925107,
+   "ridge": 0.002151761004355928
+  },
+  "D disordered ground state W=8": {
+   "rel10k": 4.97331594937155,
+   "leak": 0.0016690682712703795,
+   "ridge": 0.0020975334803931397
+  }
+ },
+ {
+  "L": 5,
+  "colours": 6,
+  "prime": 7,
+  "settings": 49,
+  "rank": 740,
+  "columns": 740,
+  "identifiable": true,
+  "sigma_min": 0.05429605682574914,
+  "cond": 128.92280598690468,
+  "B Slater ground state, phase-imprinted": {
+   "rel10k": 3.1103476550480305,
+   "leak": 0.0004100106211104272,
+   "ridge": 0.001994815773580828
+  },
+  "W_AN": 2.984591592140391e-05,
+  "R archived synthetic generator": {
+   "rel10k": 4.933909586340164,
+   "leak": 5.82385817003672e-05,
+   "ridge": 0.0020907417819715658
+  },
+  "C Haar-random Slater (dense long range)": {
+   "rel10k": 17.543246384996504,
+   "leak": 0.0019328103004023183,
+   "ridge": 0.0021577341555411365
+  },
+  "D disordered ground state W=8": {
+   "rel10k": 4.9737915277106275,
+   "leak": 6.70453614429325e-05,
+   "ridge": 0.0020955651740240315
+  }
+ },
+ {
+  "L": 6,
+  "colours": 7,
+  "prime": 7,
+  "settings": 49,
+  "rank": 868,
+  "columns": 868,
+  "identifiable": true,
+  "sigma_min": 0.00978182318589651,
+  "cond": 715.6130168139457,
+  "B Slater ground state, phase-imprinted": {
+   "rel10k": 3.1103441115248773,
+   "leak": 2.0526924065932546e-09,
+   "ridge": 0.0020813642950526885
+  },
+  "W_AN": 1.978993783764548e-06,
+  "R archived synthetic generator": {
+   "rel10k": 4.933901069064719,
+   "leak": 3.8688042451605985e-06,
+   "ridge": 0.0020900931050835004
+  },
+  "C Haar-random Slater (dense long range)": {
+   "rel10k": 17.543155609009638,
+   "leak": 0.00014489820130649518,
+   "ridge": 0.002292346601257058
+  },
+  "D disordered ground state W=8": {
+   "rel10k": 4.973737431955307,
+   "leak": 2.585883693901797e-06,
+   "ridge": 0.002097631502544053
+  }
+ }
+]

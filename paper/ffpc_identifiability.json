@@ -1,0 +1,16 @@
+{
+ "obstructions": [],
+ "searched_hamiltonians": 121900,
+ "connected_graphs": 141,
+ "disconnected_control": true,
+ "pi_flux_plaquette_contrast_minmax": {
+  "(0, 2)": [
+   5.065592019413205e-06,
+   0.7070893244147806
+  ],
+  "(0, 1)": [
+   0.0026765234194490732,
+   0.49999868651682444
+  ]
+ }
+}

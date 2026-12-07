@@ -1,0 +1,881 @@
+{
+ "theorem_A20_cases": {
+  "six-site": {
+   "N": 6,
+   "bonds": 8,
+   "connected": true,
+   "invisible_pairs": 1,
+   "min_distance_of_invisible_pair": 3,
+   "clique_number_Ginv": 2,
+   "floor_N_over_3": 2,
+   "degree_bound_holds": true,
+   "pair_bound_N_N_minus_4_over_2": 6,
+   "cycle_rank": 3,
+   "vertex_connectivity": 2
+  },
+  "seven-site hub": {
+   "N": 7,
+   "bonds": 8,
+   "connected": true,
+   "invisible_pairs": 1,
+   "min_distance_of_invisible_pair": 4,
+   "clique_number_Ginv": 2,
+   "floor_N_over_3": 2,
+   "degree_bound_holds": true,
+   "pair_bound_N_N_minus_4_over_2": 10,
+   "cycle_rank": 2,
+   "vertex_connectivity": 1
+  },
+  "2-star web": {
+   "N": 6,
+   "bonds": 8,
+   "connected": true,
+   "invisible_pairs": 1,
+   "min_distance_of_invisible_pair": 3,
+   "clique_number_Ginv": 2,
+   "floor_N_over_3": 2,
+   "degree_bound_holds": true,
+   "pair_bound_N_N_minus_4_over_2": 6,
+   "cycle_rank": 3,
+   "vertex_connectivity": 2
+  },
+  "3-star web": {
+   "N": 9,
+   "bonds": 18,
+   "connected": true,
+   "invisible_pairs": 3,
+   "min_distance_of_invisible_pair": 3,
+   "clique_number_Ginv": 3,
+   "floor_N_over_3": 3,
+   "degree_bound_holds": true,
+   "pair_bound_N_N_minus_4_over_2": 22,
+   "cycle_rank": 10,
+   "vertex_connectivity": 2
+  },
+  "4-star web": {
+   "N": 12,
+   "bonds": 32,
+   "connected": true,
+   "invisible_pairs": 6,
+   "min_distance_of_invisible_pair": 3,
+   "clique_number_Ginv": 4,
+   "floor_N_over_3": 4,
+   "degree_bound_holds": true,
+   "pair_bound_N_N_minus_4_over_2": 48,
+   "cycle_rank": 21,
+   "vertex_connectivity": 2
+  },
+  "5-star web": {
+   "N": 15,
+   "bonds": 50,
+   "connected": true,
+   "invisible_pairs": 10,
+   "min_distance_of_invisible_pair": 3,
+   "clique_number_Ginv": 5,
+   "floor_N_over_3": 5,
+   "degree_bound_holds": true,
+   "pair_bound_N_N_minus_4_over_2": 82,
+   "cycle_rank": 36,
+   "vertex_connectivity": 2
+  },
+  "six-site + paths 1,1": {
+   "N": 8,
+   "bonds": 10,
+   "connected": true,
+   "invisible_pairs": 4,
+   "min_distance_of_invisible_pair": 3,
+   "clique_number_Ginv": 2,
+   "floor_N_over_3": 2,
+   "degree_bound_holds": true,
+   "pair_bound_N_N_minus_4_over_2": 16,
+   "cycle_rank": 3,
+   "vertex_connectivity": 1
+  },
+  "six-site + paths 2,3": {
+   "N": 11,
+   "bonds": 13,
+   "connected": true,
+   "invisible_pairs": 12,
+   "min_distance_of_invisible_pair": 3,
+   "clique_number_Ginv": 2,
+   "floor_N_over_3": 3,
+   "degree_bound_holds": true,
+   "pair_bound_N_N_minus_4_over_2": 38,
+   "cycle_rank": 3,
+   "vertex_connectivity": 1
+  },
+  "six-site + paths 4,4": {
+   "N": 14,
+   "bonds": 16,
+   "connected": true,
+   "invisible_pairs": 25,
+   "min_distance_of_invisible_pair": 3,
+   "clique_number_Ginv": 2,
+   "floor_N_over_3": 4,
+   "degree_bound_holds": true,
+   "pair_bound_N_N_minus_4_over_2": 70,
+   "cycle_rank": 3,
+   "vertex_connectivity": 1
+  },
+  "3-star web + paths 2,2,2": {
+   "N": 15,
+   "bonds": 24,
+   "connected": true,
+   "invisible_pairs": 27,
+   "min_distance_of_invisible_pair": 3,
+   "clique_number_Ginv": 3,
+   "floor_N_over_3": 5,
+   "degree_bound_holds": true,
+   "pair_bound_N_N_minus_4_over_2": 82,
+   "cycle_rank": 10,
+   "vertex_connectivity": 1
+  }
+ },
+ "quadratic_family": [
+  {
+   "N": 6,
+   "invisible_pairs": 1,
+   "lower_formula": 1,
+   "quarter_N_minus_4_sq": 1
+  },
+  {
+   "N": 8,
+   "invisible_pairs": 4,
+   "lower_formula": 4,
+   "quarter_N_minus_4_sq": 4
+  },
+  {
+   "N": 10,
+   "invisible_pairs": 9,
+   "lower_formula": 9,
+   "quarter_N_minus_4_sq": 9
+  },
+  {
+   "N": 12,
+   "invisible_pairs": 16,
+   "lower_formula": 16,
+   "quarter_N_minus_4_sq": 16
+  },
+  {
+   "N": 14,
+   "invisible_pairs": 25,
+   "lower_formula": 25,
+   "quarter_N_minus_4_sq": 25
+  },
+  {
+   "N": 16,
+   "invisible_pairs": 36,
+   "lower_formula": 36,
+   "quarter_N_minus_4_sq": 36
+  },
+  {
+   "N": 18,
+   "invisible_pairs": 49,
+   "lower_formula": 49,
+   "quarter_N_minus_4_sq": 49
+  },
+  {
+   "N": 20,
+   "invisible_pairs": 64,
+   "lower_formula": 64,
+   "quarter_N_minus_4_sq": 64
+  },
+  {
+   "N": 22,
+   "invisible_pairs": 81,
+   "lower_formula": 81,
+   "quarter_N_minus_4_sq": 81
+  }
+ ],
+ "flux_zero_and_same_sign": {
+  "positive_gauge_tested": 992,
+  "positive_gauge_obstructed": 0,
+  "same_sign_tested": 992,
+  "same_sign_obstructed": 0
+ },
+ "every_invisible_pair_has_two_geodesics_of_opposite_sign": {
+  "six-site": true,
+  "seven-site hub": true,
+  "2-star web": true,
+  "3-star web": true,
+  "4-star web": true,
+  "5-star web": true,
+  "six-site + paths 1,1": true,
+  "six-site + paths 2,3": true,
+  "six-site + paths 4,4": true,
+  "3-star web + paths 2,2,2": true
+ },
+ "compact_localized_projections": {
+  "six-site": {
+   "all_projections_supported_in_S_i": true,
+   "nonzero_projections": 2
+  },
+  "seven-site hub": {
+   "all_projections_supported_in_S_i": true,
+   "nonzero_projections": 2
+  },
+  "3-star web": {
+   "all_projections_supported_in_S_i": true,
+   "nonzero_projections": 6
+  }
+ },
+ "minimum_control": {
+  "six-site": {
+   "invisible_pairs": 1,
+   "hitting_lower_bound": 1,
+   "generic_upper_bound": 1,
+   "witness": [
+    1
+   ],
+   "exact": true,
+   "sites_in_old_set_that_provably_cannot_help": {},
+   "refined_sites_failing_alone": {},
+   "singles_removing": {
+    "(0, 3)": [
+     1,
+     2,
+     4,
+     5
+    ]
+   }
+  },
+  "seven-site hub": {
+   "invisible_pairs": 1,
+   "hitting_lower_bound": 1,
+   "generic_upper_bound": 1,
+   "witness": [
+    1
+   ],
+   "exact": true,
+   "sites_in_old_set_that_provably_cannot_help": {},
+   "refined_sites_failing_alone": {},
+   "singles_removing": {
+    "(0, 3)": [
+     1,
+     2,
+     4,
+     5
+    ]
+   }
+  },
+  "3-star web": {
+   "invisible_pairs": 3,
+   "hitting_lower_bound": 2,
+   "generic_upper_bound": 2,
+   "witness": [
+    1,
+    4
+   ],
+   "exact": true,
+   "sites_in_old_set_that_provably_cannot_help": {},
+   "refined_sites_failing_alone": {},
+   "singles_removing": {
+    "(0, 3)": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "(0, 6)": [
+     1,
+     2,
+     7,
+     8
+    ],
+    "(3, 6)": [
+     4,
+     5,
+     7,
+     8
+    ]
+   }
+  },
+  "4-star web": {
+   "invisible_pairs": 6,
+   "hitting_lower_bound": 3,
+   "generic_upper_bound": 3,
+   "witness": [
+    1,
+    4,
+    7
+   ],
+   "exact": true,
+   "sites_in_old_set_that_provably_cannot_help": {},
+   "refined_sites_failing_alone": {},
+   "singles_removing": {
+    "(0, 3)": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "(0, 6)": [
+     1,
+     2,
+     7,
+     8
+    ],
+    "(0, 9)": [
+     1,
+     2,
+     10,
+     11
+    ],
+    "(3, 6)": [
+     4,
+     5,
+     7,
+     8
+    ],
+    "(3, 9)": [
+     4,
+     5,
+     10,
+     11
+    ],
+    "(6, 9)": [
+     7,
+     8,
+     10,
+     11
+    ]
+   }
+  },
+  "six-site + paths 2,3": {
+   "invisible_pairs": 12,
+   "hitting_lower_bound": 1,
+   "generic_upper_bound": 1,
+   "witness": [
+    1
+   ],
+   "exact": true,
+   "sites_in_old_set_that_provably_cannot_help": {
+    "(0, 3)": [
+     6,
+     7,
+     9
+    ],
+    "(0, 8)": [
+     3,
+     6,
+     7,
+     9,
+     10
+    ],
+    "(0, 9)": [
+     3,
+     6,
+     7
+    ],
+    "(0, 10)": [
+     3,
+     6,
+     7,
+     8,
+     9
+    ],
+    "(3, 6)": [
+     0,
+     7,
+     9
+    ],
+    "(3, 7)": [
+     0,
+     6,
+     9
+    ],
+    "(6, 8)": [
+     0,
+     3,
+     7,
+     9,
+     10
+    ],
+    "(6, 9)": [
+     0,
+     3,
+     7
+    ],
+    "(6, 10)": [
+     0,
+     3,
+     7,
+     8,
+     9
+    ],
+    "(7, 8)": [
+     0,
+     3,
+     6,
+     9,
+     10
+    ],
+    "(7, 9)": [
+     0,
+     3,
+     6
+    ],
+    "(7, 10)": [
+     0,
+     3,
+     6,
+     8,
+     9
+    ]
+   },
+   "refined_sites_failing_alone": {
+    "(0, 3)": [
+     8,
+     10
+    ],
+    "(0, 9)": [
+     8,
+     10
+    ],
+    "(3, 6)": [
+     8,
+     10
+    ],
+    "(3, 7)": [
+     8,
+     10
+    ],
+    "(6, 9)": [
+     8,
+     10
+    ],
+    "(7, 9)": [
+     8,
+     10
+    ]
+   },
+   "singles_removing": {
+    "(0, 3)": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "(0, 8)": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "(0, 9)": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "(0, 10)": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "(3, 6)": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "(3, 7)": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "(6, 8)": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "(6, 9)": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "(6, 10)": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "(7, 8)": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "(7, 9)": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "(7, 10)": [
+     1,
+     2,
+     4,
+     5
+    ]
+   }
+  },
+  "3-star web + paths 2,2,2": {
+   "invisible_pairs": 27,
+   "hitting_lower_bound": 2,
+   "generic_upper_bound": 2,
+   "witness": [
+    1,
+    4
+   ],
+   "exact": true,
+   "sites_in_old_set_that_provably_cannot_help": {
+    "(0, 3)": [
+     9,
+     10,
+     11,
+     12
+    ],
+    "(0, 6)": [
+     9,
+     10,
+     13,
+     14
+    ],
+    "(0, 11)": [
+     3,
+     9,
+     10,
+     12
+    ],
+    "(0, 12)": [
+     3,
+     9,
+     10,
+     11
+    ],
+    "(0, 13)": [
+     6,
+     9,
+     10,
+     14
+    ],
+    "(0, 14)": [
+     6,
+     9,
+     10,
+     13
+    ],
+    "(3, 6)": [
+     11,
+     12,
+     13,
+     14
+    ],
+    "(3, 9)": [
+     0,
+     10,
+     11,
+     12
+    ],
+    "(3, 10)": [
+     0,
+     9,
+     11,
+     12
+    ],
+    "(3, 13)": [
+     6,
+     11,
+     12,
+     14
+    ],
+    "(3, 14)": [
+     6,
+     11,
+     12,
+     13
+    ],
+    "(6, 9)": [
+     0,
+     10,
+     13,
+     14
+    ],
+    "(6, 10)": [
+     0,
+     9,
+     13,
+     14
+    ],
+    "(6, 11)": [
+     3,
+     12,
+     13,
+     14
+    ],
+    "(6, 12)": [
+     3,
+     11,
+     13,
+     14
+    ],
+    "(9, 11)": [
+     0,
+     3,
+     10,
+     12
+    ],
+    "(9, 12)": [
+     0,
+     3,
+     10,
+     11
+    ],
+    "(9, 13)": [
+     0,
+     6,
+     10,
+     14
+    ],
+    "(9, 14)": [
+     0,
+     6,
+     10,
+     13
+    ],
+    "(10, 11)": [
+     0,
+     3,
+     9,
+     12
+    ],
+    "(10, 12)": [
+     0,
+     3,
+     9,
+     11
+    ],
+    "(10, 13)": [
+     0,
+     6,
+     9,
+     14
+    ],
+    "(10, 14)": [
+     0,
+     6,
+     9,
+     13
+    ],
+    "(11, 13)": [
+     3,
+     6,
+     12,
+     14
+    ],
+    "(11, 14)": [
+     3,
+     6,
+     12,
+     13
+    ],
+    "(12, 13)": [
+     3,
+     6,
+     11,
+     14
+    ],
+    "(12, 14)": [
+     3,
+     6,
+     11,
+     13
+    ]
+   },
+   "refined_sites_failing_alone": {},
+   "singles_removing": {
+    "(0, 3)": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "(0, 6)": [
+     1,
+     2,
+     7,
+     8
+    ],
+    "(0, 11)": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "(0, 12)": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "(0, 13)": [
+     1,
+     2,
+     7,
+     8
+    ],
+    "(0, 14)": [
+     1,
+     2,
+     7,
+     8
+    ],
+    "(3, 6)": [
+     4,
+     5,
+     7,
+     8
+    ],
+    "(3, 9)": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "(3, 10)": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "(3, 13)": [
+     4,
+     5,
+     7,
+     8
+    ],
+    "(3, 14)": [
+     4,
+     5,
+     7,
+     8
+    ],
+    "(6, 9)": [
+     1,
+     2,
+     7,
+     8
+    ],
+    "(6, 10)": [
+     1,
+     2,
+     7,
+     8
+    ],
+    "(6, 11)": [
+     4,
+     5,
+     7,
+     8
+    ],
+    "(6, 12)": [
+     4,
+     5,
+     7,
+     8
+    ],
+    "(9, 11)": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "(9, 12)": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "(9, 13)": [
+     1,
+     2,
+     7,
+     8
+    ],
+    "(9, 14)": [
+     1,
+     2,
+     7,
+     8
+    ],
+    "(10, 11)": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "(10, 12)": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "(10, 13)": [
+     1,
+     2,
+     7,
+     8
+    ],
+    "(10, 14)": [
+     1,
+     2,
+     7,
+     8
+    ],
+    "(11, 13)": [
+     4,
+     5,
+     7,
+     8
+    ],
+    "(11, 14)": [
+     4,
+     5,
+     7,
+     8
+    ],
+    "(12, 13)": [
+     4,
+     5,
+     7,
+     8
+    ],
+    "(12, 14)": [
+     4,
+     5,
+     7,
+     8
+    ]
+   }
+  }
+ },
+ "symbolic_check_of_failing_single_sites": {
+  "six-site + paths 2,3 (0, 3) site 8": false,
+  "six-site + paths 2,3 (0, 3) site 10": false,
+  "six-site + paths 2,3 (0, 9) site 8": false,
+  "six-site + paths 2,3 (0, 9) site 10": false,
+  "six-site + paths 2,3 (3, 6) site 8": false,
+  "six-site + paths 2,3 (3, 6) site 10": false,
+  "six-site + paths 2,3 (3, 7) site 8": false,
+  "six-site + paths 2,3 (3, 7) site 10": false,
+  "six-site + paths 2,3 (6, 9) site 8": false,
+  "six-site + paths 2,3 (6, 9) site 10": false,
+  "six-site + paths 2,3 (7, 9) site 8": false,
+  "six-site + paths 2,3 (7, 9) site 10": false
+ }
+}

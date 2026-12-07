@@ -1,0 +1,487 @@
+{
+  "seed": 20261204,
+  "states": 30,
+  "cutoff_scaled_forward": 0.001,
+  "results": [
+    {
+      "n": 20,
+      "method": "Kiser-local-400",
+      "settings": 400,
+      "copies": 1000,
+      "edge": [
+        9,
+        10
+      ],
+      "rank_truncated": 165,
+      "input_radius": 8,
+      "output_radius": 2,
+      "relative_rmse_pct": 23.48720037238208,
+      "absolute_complex_rmse": 0.050235212717311115,
+      "absolute_imag_rmse": 0.03775686150715744,
+      "relative_imag_rmse_pct": 24.136701346692757,
+      "bias_abs": 0.0006823784676052867,
+      "random_setting_relative_rmse_pct": 24.4909030157139,
+      "max_state_abs_rmse": 0.050575399451900954
+    },
+    {
+      "n": 20,
+      "method": "Kiser-local-400",
+      "settings": 400,
+      "copies": 4000,
+      "edge": [
+        9,
+        10
+      ],
+      "rank_truncated": 165,
+      "input_radius": 8,
+      "output_radius": 2,
+      "relative_rmse_pct": 11.449481275038847,
+      "absolute_complex_rmse": 0.024488534956714953,
+      "absolute_imag_rmse": 0.018294679555383286,
+      "relative_imag_rmse_pct": 11.695178016266652,
+      "bias_abs": 0.0006823784676052867,
+      "random_setting_relative_rmse_pct": 12.248568228252065,
+      "max_state_abs_rmse": 0.024671242197401834
+    },
+    {
+      "n": 20,
+      "method": "Kiser-local-400",
+      "settings": 400,
+      "copies": 10000,
+      "edge": [
+        9,
+        10
+      ],
+      "rank_truncated": 165,
+      "input_radius": 8,
+      "output_radius": 2,
+      "relative_rmse_pct": 7.245503529478263,
+      "absolute_complex_rmse": 0.015496926209875653,
+      "absolute_imag_rmse": 0.011579325625233075,
+      "relative_imag_rmse_pct": 7.402276387813002,
+      "bias_abs": 0.0006823784676052867,
+      "random_setting_relative_rmse_pct": 7.750615605586065,
+      "max_state_abs_rmse": 0.015614693997182455
+    },
+    {
+      "n": 20,
+      "method": "Kiser-local-400",
+      "settings": 400,
+      "copies": 50000,
+      "edge": [
+        9,
+        10
+      ],
+      "rank_truncated": 165,
+      "input_radius": 8,
+      "output_radius": 2,
+      "relative_rmse_pct": 3.252828721394796,
+      "absolute_complex_rmse": 0.006957259280011581,
+      "absolute_imag_rmse": 0.005204456963256592,
+      "relative_imag_rmse_pct": 3.3270356268893497,
+      "bias_abs": 0.0006823784676052867,
+      "random_setting_relative_rmse_pct": 3.477907253608893,
+      "max_state_abs_rmse": 0.0070654855785736
+    },
+    {
+      "n": 20,
+      "method": "QFP-SparseFFPC",
+      "settings": 25,
+      "copies": 1000,
+      "edge": [
+        9,
+        10
+      ],
+      "rank_truncated": 53,
+      "input_radius": 8,
+      "output_radius": 2,
+      "relative_rmse_pct": 14.979771946048547,
+      "absolute_complex_rmse": 0.03203923917008923,
+      "absolute_imag_rmse": 0.022619391198954817,
+      "relative_imag_rmse_pct": 14.459821823635627,
+      "bias_abs": 0.0003067111320497854,
+      "random_setting_relative_rmse_pct": 15.477293803663061,
+      "max_state_abs_rmse": 0.03214353829003738
+    },
+    {
+      "n": 20,
+      "method": "QFP-SparseFFPC",
+      "settings": 25,
+      "copies": 4000,
+      "edge": [
+        9,
+        10
+      ],
+      "rank_truncated": 53,
+      "input_radius": 8,
+      "output_radius": 2,
+      "relative_rmse_pct": 7.490915484773765,
+      "absolute_complex_rmse": 0.016021821539339322,
+      "absolute_imag_rmse": 0.011311231156100606,
+      "relative_imag_rmse_pct": 7.230892541914585,
+      "bias_abs": 0.0003067111320497854,
+      "random_setting_relative_rmse_pct": 7.739643323974582,
+      "max_state_abs_rmse": 0.016074057455866056
+    },
+    {
+      "n": 20,
+      "method": "QFP-SparseFFPC",
+      "settings": 25,
+      "copies": 10000,
+      "edge": [
+        9,
+        10
+      ],
+      "rank_truncated": 53,
+      "input_radius": 8,
+      "output_radius": 2,
+      "relative_rmse_pct": 4.738972910758556,
+      "absolute_complex_rmse": 0.010135874368128728,
+      "absolute_imag_rmse": 0.007155792665932849,
+      "relative_imag_rmse_pct": 4.574459411668371,
+      "bias_abs": 0.0003067111320497854,
+      "random_setting_relative_rmse_pct": 4.896240378273089,
+      "max_state_abs_rmse": 0.010169020451978641
+    },
+    {
+      "n": 20,
+      "method": "QFP-SparseFFPC",
+      "settings": 25,
+      "copies": 50000,
+      "edge": [
+        9,
+        10
+      ],
+      "rank_truncated": 53,
+      "input_radius": 8,
+      "output_radius": 2,
+      "relative_rmse_pct": 2.123210765555971,
+      "absolute_complex_rmse": 0.004541194470193541,
+      "absolute_imag_rmse": 0.003205951522360598,
+      "relative_imag_rmse_pct": 2.049457802855883,
+      "bias_abs": 0.0003067111320497854,
+      "random_setting_relative_rmse_pct": 2.193418581474692,
+      "max_state_abs_rmse": 0.0045563427231176835
+    },
+    {
+      "n": 70,
+      "method": "Kiser-local-400",
+      "settings": 400,
+      "copies": 1000,
+      "edge": [
+        34,
+        35
+      ],
+      "rank_truncated": 165,
+      "input_radius": 8,
+      "output_radius": 2,
+      "relative_rmse_pct": 23.650600351210013,
+      "absolute_complex_rmse": 0.04857920439619664,
+      "absolute_imag_rmse": 0.03539403747413528,
+      "relative_imag_rmse_pct": 24.141699094161176,
+      "bias_abs": 0.0008855113961502239,
+      "random_setting_relative_rmse_pct": 24.691720837508598,
+      "max_state_abs_rmse": 0.048954503051037886
+    },
+    {
+      "n": 70,
+      "method": "Kiser-local-400",
+      "settings": 400,
+      "copies": 4000,
+      "edge": [
+        34,
+        35
+      ],
+      "rank_truncated": 165,
+      "input_radius": 8,
+      "output_radius": 2,
+      "relative_rmse_pct": 11.609315438371013,
+      "absolute_complex_rmse": 0.02384596159106349,
+      "absolute_imag_rmse": 0.017349567372817624,
+      "relative_imag_rmse_pct": 11.833858604984492,
+      "bias_abs": 0.0008855113961502239,
+      "random_setting_relative_rmse_pct": 12.351504360203073,
+      "max_state_abs_rmse": 0.02401530612838156
+    },
+    {
+      "n": 70,
+      "method": "Kiser-local-400",
+      "settings": 400,
+      "copies": 10000,
+      "edge": [
+        34,
+        35
+      ],
+      "rank_truncated": 165,
+      "input_radius": 8,
+      "output_radius": 2,
+      "relative_rmse_pct": 7.349965602888288,
+      "absolute_complex_rmse": 0.015097100116930311,
+      "absolute_imag_rmse": 0.010975916759794877,
+      "relative_imag_rmse_pct": 7.486494862055918,
+      "bias_abs": 0.0008855113961502239,
+      "random_setting_relative_rmse_pct": 7.818911456759651,
+      "max_state_abs_rmse": 0.015206935248873142
+    },
+    {
+      "n": 70,
+      "method": "Kiser-local-400",
+      "settings": 400,
+      "copies": 50000,
+      "edge": [
+        34,
+        35
+      ],
+      "rank_truncated": 165,
+      "input_radius": 8,
+      "output_radius": 2,
+      "relative_rmse_pct": 3.3095440852474547,
+      "absolute_complex_rmse": 0.0067979254728404446,
+      "absolute_imag_rmse": 0.004917772641628572,
+      "relative_imag_rmse_pct": 3.354332983753379,
+      "bias_abs": 0.0008855113961502239,
+      "random_setting_relative_rmse_pct": 3.517919620059231,
+      "max_state_abs_rmse": 0.006895272603191081
+    },
+    {
+      "n": 70,
+      "method": "QFP-SparseFFPC",
+      "settings": 25,
+      "copies": 1000,
+      "edge": [
+        34,
+        35
+      ],
+      "rank_truncated": 53,
+      "input_radius": 8,
+      "output_radius": 2,
+      "relative_rmse_pct": 15.628038052670409,
+      "absolute_complex_rmse": 0.03210056588831465,
+      "absolute_imag_rmse": 0.02269694238786097,
+      "relative_imag_rmse_pct": 15.481216402216583,
+      "bias_abs": 0.0002881574280635173,
+      "random_setting_relative_rmse_pct": 16.10520793236766,
+      "max_state_abs_rmse": 0.03218447530003138
+    },
+    {
+      "n": 70,
+      "method": "QFP-SparseFFPC",
+      "settings": 25,
+      "copies": 4000,
+      "edge": [
+        34,
+        35
+      ],
+      "rank_truncated": 53,
+      "input_radius": 8,
+      "output_radius": 2,
+      "relative_rmse_pct": 7.814963464960213,
+      "absolute_complex_rmse": 0.01605222285588568,
+      "absolute_imag_rmse": 0.011349730151592331,
+      "relative_imag_rmse_pct": 7.7414669157171225,
+      "bias_abs": 0.0002881574280635173,
+      "random_setting_relative_rmse_pct": 8.053520425933861,
+      "max_state_abs_rmse": 0.0160941263060274
+    },
+    {
+      "n": 70,
+      "method": "QFP-SparseFFPC",
+      "settings": 25,
+      "copies": 10000,
+      "edge": [
+        34,
+        35
+      ],
+      "rank_truncated": 53,
+      "input_radius": 8,
+      "output_radius": 2,
+      "relative_rmse_pct": 4.9438112904168054,
+      "absolute_complex_rmse": 0.010154770517742702,
+      "absolute_imag_rmse": 0.00717979182603374,
+      "relative_imag_rmse_pct": 4.897219593822539,
+      "bias_abs": 0.0002881574280635173,
+      "random_setting_relative_rmse_pct": 5.094652587975069,
+      "max_state_abs_rmse": 0.010181207776957005
+    },
+    {
+      "n": 70,
+      "method": "QFP-SparseFFPC",
+      "settings": 25,
+      "copies": 50000,
+      "edge": [
+        34,
+        35
+      ],
+      "rank_truncated": 53,
+      "input_radius": 8,
+      "output_radius": 2,
+      "relative_rmse_pct": 2.214497385585993,
+      "absolute_complex_rmse": 0.004548659210831453,
+      "absolute_imag_rmse": 0.0032156435248894112,
+      "relative_imag_rmse_pct": 2.193338310971107,
+      "bias_abs": 0.0002881574280635173,
+      "random_setting_relative_rmse_pct": 2.281850488999855,
+      "max_state_abs_rmse": 0.004560289456523565
+    },
+    {
+      "n": 100,
+      "method": "Kiser-local-400",
+      "settings": 400,
+      "copies": 1000,
+      "edge": [
+        49,
+        50
+      ],
+      "rank_truncated": 165,
+      "input_radius": 8,
+      "output_radius": 2,
+      "relative_rmse_pct": 23.925446361434553,
+      "absolute_complex_rmse": 0.04905147375191043,
+      "absolute_imag_rmse": 0.0357257924056649,
+      "relative_imag_rmse_pct": 26.61922406033861,
+      "bias_abs": 0.00118914687217861,
+      "random_setting_relative_rmse_pct": 25.03253620089483,
+      "max_state_abs_rmse": 0.049279111194572914
+    },
+    {
+      "n": 100,
+      "method": "Kiser-local-400",
+      "settings": 400,
+      "copies": 4000,
+      "edge": [
+        49,
+        50
+      ],
+      "rank_truncated": 165,
+      "input_radius": 8,
+      "output_radius": 2,
+      "relative_rmse_pct": 11.714734934761482,
+      "absolute_complex_rmse": 0.024017316311777556,
+      "absolute_imag_rmse": 0.017460183984278687,
+      "relative_imag_rmse_pct": 13.009551875987285,
+      "bias_abs": 0.00118914687217861,
+      "random_setting_relative_rmse_pct": 12.526343647045435,
+      "max_state_abs_rmse": 0.02413278117238657
+    },
+    {
+      "n": 100,
+      "method": "Kiser-local-400",
+      "settings": 400,
+      "copies": 10000,
+      "edge": [
+        49,
+        50
+      ],
+      "rank_truncated": 165,
+      "input_radius": 8,
+      "output_radius": 2,
+      "relative_rmse_pct": 7.422658569405359,
+      "absolute_complex_rmse": 0.01521778680683094,
+      "absolute_imag_rmse": 0.011072625129355038,
+      "relative_imag_rmse_pct": 8.250193191171904,
+      "bias_abs": 0.00118914687217861,
+      "random_setting_relative_rmse_pct": 7.935084654042993,
+      "max_state_abs_rmse": 0.015298111144311954
+    },
+    {
+      "n": 100,
+      "method": "Kiser-local-400",
+      "settings": 400,
+      "copies": 50000,
+      "edge": [
+        49,
+        50
+      ],
+      "rank_truncated": 165,
+      "input_radius": 8,
+      "output_radius": 2,
+      "relative_rmse_pct": 3.359808216148335,
+      "absolute_complex_rmse": 0.0068882119077828385,
+      "absolute_imag_rmse": 0.005039877172784214,
+      "relative_imag_rmse_pct": 3.755203472482139,
+      "bias_abs": 0.00118914687217861,
+      "random_setting_relative_rmse_pct": 3.586398317960543,
+      "max_state_abs_rmse": 0.007002157962962581
+    },
+    {
+      "n": 100,
+      "method": "QFP-SparseFFPC",
+      "settings": 25,
+      "copies": 1000,
+      "edge": [
+        49,
+        50
+      ],
+      "rank_truncated": 53,
+      "input_radius": 8,
+      "output_radius": 2,
+      "relative_rmse_pct": 15.654166903214506,
+      "absolute_complex_rmse": 0.03209386129567745,
+      "absolute_imag_rmse": 0.022759855197907457,
+      "relative_imag_rmse_pct": 16.95832742391163,
+      "bias_abs": 0.0002932395715207728,
+      "random_setting_relative_rmse_pct": 16.11547182461591,
+      "max_state_abs_rmse": 0.03213448559164617
+    },
+    {
+      "n": 100,
+      "method": "QFP-SparseFFPC",
+      "settings": 25,
+      "copies": 4000,
+      "edge": [
+        49,
+        50
+      ],
+      "rank_truncated": 53,
+      "input_radius": 8,
+      "output_radius": 2,
+      "relative_rmse_pct": 7.828063539994326,
+      "absolute_complex_rmse": 0.016048940005535414,
+      "absolute_imag_rmse": 0.01138150965293244,
+      "relative_imag_rmse_pct": 8.480342497547376,
+      "bias_abs": 0.0002932395715207728,
+      "random_setting_relative_rmse_pct": 8.05868794905608,
+      "max_state_abs_rmse": 0.016069359387303292
+    },
+    {
+      "n": 100,
+      "method": "QFP-SparseFFPC",
+      "settings": 25,
+      "copies": 10000,
+      "edge": [
+        49,
+        50
+      ],
+      "rank_truncated": 53,
+      "input_radius": 8,
+      "output_radius": 2,
+      "relative_rmse_pct": 4.9521415828595705,
+      "absolute_complex_rmse": 0.010152782071348393,
+      "absolute_imag_rmse": 0.007200299483341659,
+      "relative_imag_rmse_pct": 5.36493027424691,
+      "bias_abs": 0.0002932395715207728,
+      "random_setting_relative_rmse_pct": 5.097965802780182,
+      "max_state_abs_rmse": 0.01016583201189317
+    },
+    {
+      "n": 100,
+      "method": "QFP-SparseFFPC",
+      "settings": 25,
+      "copies": 50000,
+      "edge": [
+        49,
+        50
+      ],
+      "rank_truncated": 53,
+      "input_radius": 8,
+      "output_radius": 2,
+      "relative_rmse_pct": 2.2183569537579064,
+      "absolute_complex_rmse": 0.0045480312570059635,
+      "absolute_imag_rmse": 0.003226030534131992,
+      "relative_imag_rmse_pct": 2.403709584337633,
+      "bias_abs": 0.0002932395715207728,
+      "random_setting_relative_rmse_pct": 2.2834660908828743,
+      "max_state_abs_rmse": 0.004554270833816209
+    }
+  ]
+}

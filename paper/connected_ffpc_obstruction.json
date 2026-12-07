@@ -1,0 +1,55 @@
+{
+ "hermitian": true,
+ "connected": true,
+ "bonds": 8,
+ "invariant_subspace_0": true,
+ "invariant_subspace_3": true,
+ "supports": {
+  "0": [
+   0,
+   1,
+   2
+  ],
+  "1": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "2": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "3": [
+   3,
+   4,
+   5
+  ],
+  "4": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "5": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "obstructed_pairs": [
+  [
+   0,
+   3
+  ]
+ ],
+ "c03_identically_zero": true,
+ "passed": true
+}

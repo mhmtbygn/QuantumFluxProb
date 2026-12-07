@@ -1,0 +1,658 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v1157-x86_64-with-glibc2.39",
+  "quick": true,
+  "steps": {
+    "exact_rank_certificates.py": {
+      "command": [
+        "exact_rank_certificates.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "results/results_exact.json",
+      "fresh_artifact": true,
+      "seconds": 14.27,
+      "sha256": "8d4fd3b04bd828a7dff29e90362910c58e8328411d9bdf35fed2a6bd97061525"
+    },
+    "symbolic_verification.py": {
+      "command": [
+        "symbolic_verification.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "results/results_symbolic.json",
+      "fresh_artifact": true,
+      "seconds": 5.89,
+      "sha256": "82e41da5619a872314964dfb53d79d82f8179e63c2d03bfca555af05f12b0455"
+    },
+    "conjecture_tests.py": {
+      "command": [
+        "conjecture_tests.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "results/results_conjecture.json",
+      "fresh_artifact": true,
+      "seconds": 24.9,
+      "sha256": "dfb524919e9a7b326600aa091983b33cb3e0b580dc16c667174ad84c4b2b5fc0"
+    },
+    "noise_stability.py": {
+      "command": [
+        "noise_stability.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "results/results_noise.json",
+      "fresh_artifact": true,
+      "seconds": 0.73,
+      "sha256": "d05934d0b026cf45bef7575118339a1871a3ecedd0204beec2d2267af2a81409"
+    },
+    "advanced_verification.py": {
+      "command": [
+        "advanced_verification.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "results/results_advanced.json",
+      "fresh_artifact": true,
+      "seconds": 1.1,
+      "sha256": "02470361987e1824f6b8a548c17bcf61a73c8c8ffda1a9eff1cf4a588760736d"
+    },
+    "literature_benchmark.py": {
+      "command": [
+        "literature_benchmark.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "results/results_literature.json",
+      "fresh_artifact": true,
+      "seconds": 2.75,
+      "sha256": "bc9225cc04650af76792a3e0ccbf84180ecfebbeafb78dcb1d25f0502b95e4ba"
+    },
+    "extension.py": {
+      "command": [
+        "extension.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "results/results_extension.json",
+      "fresh_artifact": true,
+      "seconds": 6.12,
+      "sha256": "5295c10043803952a431a36dd1a4912ee415ea6f23188087fdb8d3062bab9e55"
+    },
+    "peruzzo_replication.py": {
+      "command": [
+        "peruzzo_replication.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "results/results_peruzzo_replication.json",
+      "fresh_artifact": true,
+      "seconds": 23.33,
+      "sha256": "0769a99a16d34bea72d0694da89b59390e538ac7fb953f20d8bc32c0bfd57811"
+    },
+    "scaling/scale_benchmark.py": {
+      "command": [
+        "scaling/scale_benchmark.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "scaling/scale_results.json",
+      "fresh_artifact": true,
+      "seconds": 5.48,
+      "sha256": "ee5e85851485278a7b8ce98cd7e32be78b88175f439703a37ac9e0cb053e4bf4"
+    },
+    "scaling/robustness.py": {
+      "command": [
+        "scaling/robustness.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "scaling/robustness_results.json",
+      "fresh_artifact": true,
+      "seconds": 14.39,
+      "sha256": "3b3765ae898e1b7f6535d7f220d1efd68b21424c675913e36951bb9a47b64839"
+    },
+    "scaling/full_comparison.py": {
+      "command": [
+        "scaling/full_comparison.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "scaling/full_comparison_results.json",
+      "fresh_artifact": true,
+      "seconds": 17.1,
+      "sha256": "a270b640b789ad0f57b266eea00d39b9ad137d05df1789bc0cac21c1f3c1d5c1"
+    },
+    "scaling/subcubic_certificates.py": {
+      "command": [
+        "scaling/subcubic_certificates.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "scaling/subcubic_results.json",
+      "fresh_artifact": true,
+      "seconds": 0.53,
+      "sha256": "0c2124b984fe7e10d089c895a322c030e42b1af4d50af5d915662a094cd78a3c"
+    },
+    "final_audit.py": {
+      "command": [
+        "final_audit.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "results/final_audit.json",
+      "fresh_artifact": true,
+      "seconds": 14.56,
+      "sha256": "10dc09984c6d80b9f96ee6a529a07f950358d76b9e40e6d6c10a21e7374e6ff1"
+    },
+    "local_replication.py": {
+      "command": [
+        "local_replication.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "results/local_replication.json",
+      "fresh_artifact": true,
+      "seconds": 2.91,
+      "sha256": "9b21e0713656b5c36ee747112c8a8c962dfa97cebf9588aa0f85b12812e4a55a"
+    },
+    "global_replication.py": {
+      "command": [
+        "global_replication.py",
+        "10",
+        "20"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "results/global_replication.json",
+      "fresh_artifact": true,
+      "seconds": 0.73,
+      "sha256": "3bb6a9f97f44fb83c67e6ea20a5acd57a8ca5372533390a2d6133156ebe0b425"
+    },
+    "device_validation.py": {
+      "command": [
+        "device_validation.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "device/results_SIMULATED.json",
+      "fresh_artifact": true,
+      "seconds": 0.8,
+      "sha256": "6f22ed9c1468ea735ea873af60655953ceb3456014de306b5ba722ec1c454f16"
+    },
+    "vertex_cycle.py": {
+      "command": [
+        "vertex_cycle.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "results/vertex_cycle.json",
+      "fresh_artifact": true,
+      "seconds": 7.12,
+      "sha256": "29a04577ee322e2084894b51fcaf3afbb50ffdcfb8365eba88ebc29c94ce1309"
+    },
+    "arboricity_certificate.py": {
+      "command": [
+        "arboricity_certificate.py",
+        "suite"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "results/graph_certificates_new.json",
+      "fresh_artifact": true,
+      "seconds": 20.97,
+      "sha256": "20c77809eebab7a8cb938b1738108d50161a19e8d9ab6985a93983e4e8aa68e2"
+    },
+    "device_noise_validation.py": {
+      "command": [
+        "device_noise_validation.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "results/device_noise_validation.json",
+      "fresh_artifact": true,
+      "seconds": 3.32,
+      "sha256": "16c6ab075e3f7695a652a18a98d17eb4889244c4232ee0ded7df0ec4b8639dc8"
+    },
+    "compact_device.py": {
+      "command": [
+        "compact_device.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "results/compact_device.json",
+      "fresh_artifact": true,
+      "seconds": 4.09,
+      "sha256": "a52ce54935e3e3058481f2b534d49e6e924a7fe6c60e23a197e37e482322297e"
+    },
+    "calibrated_device.py": {
+      "command": [
+        "calibrated_device.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "results/calibrated_device.json",
+      "fresh_artifact": true,
+      "seconds": 2.68,
+      "sha256": "47d266459a6fc1b32b6221df4e70bd5055b9d1fdd29abd7eae751933e88d18db"
+    },
+    "validate_device_counts.py": {
+      "command": [
+        "validate_device_counts.py",
+        "device/ideal_SIMULATED_counts.json",
+        "--design",
+        "trotter",
+        "--output",
+        "results/device_adapter_test.json"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "results/device_adapter_test.json",
+      "fresh_artifact": true,
+      "seconds": 0.3,
+      "sha256": "145ab03ba3070e521100ecb22fe44e1e9312d8abe487b40cf66f191186e75930"
+    },
+    "export_benchmarks.py": {
+      "command": [
+        "export_benchmarks.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "results/compact_adapter_test.json",
+      "fresh_artifact": true,
+      "seconds": 0.45,
+      "sha256": "9414f1a9c57461af7388664298906d29ccedf3ec0dcdfdf5101ebf4720b65907"
+    },
+    "paper/counterexample.py": {
+      "command": [
+        "paper/counterexample.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": null,
+      "fresh_artifact": true,
+      "seconds": 0.37,
+      "sha256": null
+    },
+    "paper/observability.py": {
+      "command": [
+        "paper/observability.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/observability_results.json",
+      "fresh_artifact": true,
+      "seconds": 0.11,
+      "sha256": "bbef343d797be0aa34700379428a6e7c6af1055ece94d3a4263e374c1ea233a5"
+    },
+    "paper/distance_td.py": {
+      "command": [
+        "paper/distance_td.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/distance_td_results.json",
+      "fresh_artifact": true,
+      "seconds": 1.63,
+      "sha256": "31fcec97958a846eca004aad23fe33096e4b8b7aa049818d07168deead4a317f"
+    },
+    "paper/degree_theorem_certs.py": {
+      "command": [
+        "paper/degree_theorem_certs.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/degree_theorem_certificates.json",
+      "fresh_artifact": true,
+      "seconds": 0.57,
+      "sha256": "7346cab41d772e170d3b384d41825c38951078116f65a8e8cdce63a9eb94a265"
+    },
+    "paper/open_class_checks.py": {
+      "command": [
+        "paper/open_class_checks.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/open_class_checks.json",
+      "fresh_artifact": true,
+      "seconds": 0.76,
+      "sha256": "058f56dd9439cab6e4864288cba7dfdaece31cd9b66741cd7536f7cb481b6f05"
+    },
+    "paper/settings_tradeoff.py": {
+      "command": [
+        "paper/settings_tradeoff.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/settings_tradeoff.json",
+      "fresh_artifact": true,
+      "seconds": 10.03,
+      "sha256": "18b3f80cc2486a39ae9a7142be280c6446857049b4d054ef2131955429651fb4"
+    },
+    "paper/gf9_grid.py": {
+      "command": [
+        "paper/gf9_grid.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/gf9_grid.json",
+      "fresh_artifact": true,
+      "seconds": 12.16,
+      "sha256": "d54eb6360bd80ee944d6aa8cbeb845b9e170633fff24d92bf9d09bdb7ea44e83"
+    },
+    "paper/physical_benchmarks.py": {
+      "command": [
+        "paper/physical_benchmarks.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/physical_benchmarks.json",
+      "fresh_artifact": true,
+      "seconds": 96.11,
+      "sha256": "9fadeebb97c76092ff7068985a63902209eeb0ac7ca4caa1813d9b3bf919b1f1"
+    },
+    "paper/calibration_study.py": {
+      "command": [
+        "paper/calibration_study.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/calibration_study.json",
+      "fresh_artifact": true,
+      "seconds": 5.83,
+      "sha256": "1bf65f2dc091cc0f3c7071d8c25dcb02468191e7e4e28d502f137803e71ba06c"
+    },
+    "paper/verify_certificates.py": {
+      "command": [
+        "paper/verify_certificates.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/certificate_verification.json",
+      "fresh_artifact": true,
+      "seconds": 0.83,
+      "sha256": "e21ee09d6590303461ece3d8cc77beee637a12ac8a7d102b39fb9416b9d098fd"
+    },
+    "paper/bootstrap_coverage.py": {
+      "command": [
+        "paper/bootstrap_coverage.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/bootstrap_coverage.json",
+      "fresh_artifact": true,
+      "seconds": 28.69,
+      "sha256": "cfa79017c94709e22bfcfbcf90720510cd85026f29d1bc4e92c8e29045067368"
+    },
+    "paper/multi_constraint.py": {
+      "command": [
+        "paper/multi_constraint.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/multi_constraint.json",
+      "fresh_artifact": true,
+      "seconds": 4.22,
+      "sha256": "026395ef3e73a355b7912e33d73f604c1620295d7d392e82113b1d420716d76f"
+    },
+    "paper/ffpc_identifiability.py": {
+      "command": [
+        "paper/ffpc_identifiability.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/ffpc_identifiability.json",
+      "fresh_artifact": true,
+      "seconds": 33.55,
+      "sha256": "d5fff4f013d0a96c80471d659c3d8cce11fe320d6526d2924e92fc1b9237d91c"
+    },
+    "paper/certified.py": {
+      "command": [
+        "paper/certified.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/certified.json",
+      "fresh_artifact": true,
+      "seconds": 921.02,
+      "sha256": "c5a588125f7d8b182f516450a23eee37fe79046df872b51a5e4edc4dcd85c864"
+    },
+    "paper/robustness_v4.py": {
+      "command": [
+        "paper/robustness_v4.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/robustness_v4.json",
+      "fresh_artifact": true,
+      "seconds": 9.21,
+      "sha256": "ee8839773337478d0d9fa7da156576d32fdc29a7e76254cfb9f4b1da9c1b95e7"
+    },
+    "paper/calibration_repeats.py": {
+      "command": [
+        "paper/calibration_repeats.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/calibration_repeats.json",
+      "fresh_artifact": true,
+      "seconds": 2.27,
+      "sha256": "685e0e634834d32bf308a3b5ae6f23c2866157725630841a345eab9a1c80e482"
+    },
+    "paper/make_figures_v4.py": {
+      "command": [
+        "paper/make_figures_v4.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": null,
+      "fresh_artifact": true,
+      "seconds": 5.31,
+      "sha256": null
+    },
+    "paper/connected_ffpc_obstruction.py": {
+      "command": [
+        "paper/connected_ffpc_obstruction.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/connected_ffpc_obstruction.json",
+      "fresh_artifact": true,
+      "seconds": 1.45,
+      "sha256": "2dc175052e741dea80fcad6673470c28ab0271f0d49efe19889dd4c207023990"
+    },
+    "paper/permanent_invisibility.py": {
+      "command": [
+        "paper/permanent_invisibility.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/permanent_invisibility.json",
+      "fresh_artifact": true,
+      "seconds": 278.21,
+      "sha256": "35c7d93fffd3eed2926dca873d2eb0de11691873a398c87ed74e461a6744ef90"
+    },
+    "paper/e2e_certified.py": {
+      "command": [
+        "paper/e2e_certified.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/e2e_certified.json",
+      "fresh_artifact": true,
+      "seconds": 199.67,
+      "sha256": "2095fbdfcbdbf826e8b391bbd45477b68743793bdfa15f6d39a649a0846c8b58"
+    },
+    "paper/make_figure6.py": {
+      "command": [
+        "paper/make_figure6.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": null,
+      "fresh_artifact": true,
+      "seconds": 1.26,
+      "sha256": null
+    },
+    "paper/invisibility_structure.py": {
+      "command": [
+        "paper/invisibility_structure.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/invisibility_structure.json",
+      "fresh_artifact": true,
+      "seconds": 11.15,
+      "sha256": "a4d1c3709cfe0b68b78b1c056fe5fcddfed0c7adc023bd3a08096ddc8c9e612a"
+    },
+    "paper/onset_spectral.py": {
+      "command": [
+        "paper/onset_spectral.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/onset_spectral.json",
+      "fresh_artifact": true,
+      "seconds": 0.97,
+      "sha256": "e9e469779ab56204cb58446fbf4a5590231be20a13bcccbcfc5549e198ddce67"
+    },
+    "paper/robust_design.py": {
+      "command": [
+        "paper/robust_design.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/robust_design.json",
+      "fresh_artifact": true,
+      "seconds": 1313.0,
+      "sha256": "9c9c7335f919a3f42e86382ac0a3be33066efb75f382cb4be168c6241a426d95",
+      "run": "v6.1.0",
+      "log": "run_logs/v610_paper_robust_design.log"
+    },
+    "paper/open_interacting.py": {
+      "command": [
+        "paper/open_interacting.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/open_interacting.json",
+      "fresh_artifact": true,
+      "seconds": 1.1,
+      "sha256": "c1e792afd405d33766f88720d06b17d656e343cee7860a88210a9ad616ac53e5"
+    },
+    "paper/hardware_protocol.py": {
+      "command": [
+        "paper/hardware_protocol.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/hardware_protocol.json",
+      "fresh_artifact": true,
+      "seconds": 4.0,
+      "sha256": "2b349ab8a17f3ed7092cb0b793b296b00767a4df8cce494fddd0523bf303d54b",
+      "run": "v6.1.0",
+      "log": "run_logs/v610_paper_hardware_protocol.log"
+    },
+    "paper/verify_independent.py": {
+      "command": [
+        "paper/verify_independent.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/verify_independent.json",
+      "fresh_artifact": true,
+      "seconds": 1.0,
+      "sha256": "0ba4b75b7974412ba74d5f0572de9424bbdbf0f0872fbf1788896740e53514fc",
+      "run": "v6.1.0",
+      "log": "run_logs/v610_paper_verify_independent.log"
+    },
+    "run_tests.py": {
+      "command": [
+        "run_tests.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "results/tests.json",
+      "fresh_artifact": true,
+      "seconds": 5.0,
+      "sha256": "fbbf0276a5b06ff6999978713a864165afd55f8586d870fdb4e2c7a9fa1c2b21",
+      "run": "v6.1.0",
+      "log": "run_logs/v610_run_tests.log"
+    },
+    "paper/v61_exact_checks.py": {
+      "command": [
+        "paper/v61_exact_checks.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/v61_exact_checks.json",
+      "fresh_artifact": true,
+      "seconds": 808.0,
+      "sha256": "3d07f473089c2c7956117627ee77b857c36329125c03b5644eef234ff0e0585a",
+      "run": "v6.1.0",
+      "log": "run_logs/v610_paper_v61_exact_checks.log"
+    },
+    "paper/decision_rule_calibration.py": {
+      "command": [
+        "paper/decision_rule_calibration.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": "paper/decision_rule_calibration.json",
+      "fresh_artifact": true,
+      "seconds": 89.0,
+      "sha256": "0788e0a98facbc45f699b713162546635ed05afcb4e454fee47c165cf63f9e19",
+      "run": "v6.1.0",
+      "log": "run_logs/v610_paper_decision_rule_calibration.log"
+    },
+    "paper/make_figures_house.py": {
+      "command": [
+        "paper/make_figures_house.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": null,
+      "fresh_artifact": true,
+      "seconds": 17.0,
+      "sha256": null,
+      "run": "v6.1.0",
+      "log": "run_logs/v610_paper_make_figures_house.log"
+    },
+    "paper/make_figure6_house.py": {
+      "command": [
+        "paper/make_figure6_house.py"
+      ],
+      "passed": true,
+      "returncode": 0,
+      "artifact": null,
+      "fresh_artifact": true,
+      "seconds": 3.0,
+      "sha256": null,
+      "run": "v6.1.0",
+      "log": "run_logs/v610_paper_make_figure6_house.log"
+    }
+  },
+  "hardware_data": false,
+  "all_passed": true,
+  "n_steps": 55,
+  "n_passed": 55,
+  "n_failed": 0,
+  "n_skipped": 0,
+  "v6_1_0": {
+    "date": "2026-12-06",
+    "python": "3.12.16",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "rerun_steps": [
+      "paper/decision_rule_calibration.py",
+      "paper/hardware_protocol.py",
+      "paper/make_figure6_house.py",
+      "paper/make_figures_house.py",
+      "paper/robust_design.py",
+      "paper/v61_exact_checks.py",
+      "paper/verify_independent.py",
+      "run_tests.py"
+    ],
+    "note": "Version 6.1.0 re-executed the corrected steps (robust_design, hardware_protocol), the independent verifier and the unit tests, and added four steps. All other step artifacts are unchanged from the v6.0.0 run (python 3.13.18, Linux) and are checked by SHA-256 in make_manifest.py."
+  }
+}

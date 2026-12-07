@@ -1,0 +1,36 @@
+{
+  "scope": "new audit runs",
+  "all_executed_successfully": true,
+  "tests": {
+    "final_audit.py": {
+      "graphs": 52,
+      "full_rank": 156,
+      "mincut_crosscheck": 995
+    },
+    "local_replication.py": {
+      "rows": 24
+    },
+    "global_replication.py": {
+      "sizes": [
+        10,
+        20,
+        70
+      ]
+    },
+    "peruzzo_replication.py": {
+      "exact_ranks": [
+        247,
+        256
+      ]
+    },
+    "device_validation.py": {
+      "circuits": 25,
+      "source": "simulation only"
+    }
+  },
+  "open": [
+    "general arboricity equality",
+    "author-code replication",
+    "hardware measurements"
+  ]
+}

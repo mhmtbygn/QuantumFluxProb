@@ -1,0 +1,10 @@
+counterexample K3            N=3 dim O_H krylov=9 spectral=9 invisible dim N^2-dimO=0  lower bound sum d_E^2-N=0
+uniform ring C4              N=4 dim O_H krylov=8 spectral=8 invisible dim N^2-dimO=8  lower bound sum d_E^2-N=2
+uniform ring C5              N=5 dim O_H krylov=21 spectral=21 invisible dim N^2-dimO=4  lower bound sum d_E^2-N=4
+uniform ring C6              N=6 dim O_H krylov=19 spectral=19 invisible dim N^2-dimO=17  lower bound sum d_E^2-N=4
+ring C6 flux 0.7             N=6 dim O_H krylov=31 spectral=31 invisible dim N^2-dimO=5  lower bound sum d_E^2-N=0
+uniform path P4              N=4 dim O_H krylov=10 spectral=10 invisible dim N^2-dimO=6  lower bound sum d_E^2-N=0
+uniform path P6              N=6 dim O_H krylov=21 spectral=21 invisible dim N^2-dimO=15  lower bound sum d_E^2-N=0
+random-weight ring C6        N=6 dim O_H krylov=36 spectral=36 invisible dim N^2-dimO=0  lower bound sum d_E^2-N=0
+square flux pi               N=4 dim O_H krylov=9 spectral=9 invisible dim N^2-dimO=7  lower bound sum d_E^2-N=4
+persistent current X: max |population change| over t: 2.48676242710657e-16  bond currents: [0.5774 0.5774 0.5774 0.5774 0.5774 0.5774]

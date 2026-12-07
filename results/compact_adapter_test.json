@@ -1,0 +1,50 @@
+{
+  "design": "compact",
+  "provenance": "externally supplied counts; provenance not independently verified",
+  "metadata": {},
+  "source_label": "SIMULATED only",
+  "total_shots": 50000,
+  "shots_per_setting": [
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000
+  ],
+  "single_excitation_fraction": 1.0,
+  "reference_relative_rmse_pct": 1.02584500478787,
+  "estimates": [
+    [
+      -0.0015424903453564226,
+      -0.24819155178094798
+    ],
+    [
+      -0.003487106470182851,
+      -0.24943400938805627
+    ],
+    [
+      0.00023464796323022482,
+      -0.2512436374107018
+    ]
+  ]
+}

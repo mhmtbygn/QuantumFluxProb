@@ -1,0 +1,118 @@
+Path-70 SparseFFPC rank 478 / 478 cond 8.6
+   A thermal beta=0.5, boosted                      rel 8.68%  abs 0.0102  leak 0.00%  bound 0.00%
+   A thermal beta=2, boosted                        rel 3.64%  abs 0.0101  leak 0.01%  bound 0.01%
+   A thermal beta=10, boosted                       rel 3.21%  abs 0.0100  leak 0.05%  bound 0.08%
+   A thermal beta=2, equilibrium (J=0)              rel 3.64%  abs 0.0101  leak 0.01%  bound 0.01%
+   B Slater ground state, phase-imprinted           rel 3.19%  abs 0.0101  leak 0.06%  bound 0.11%
+   B Slater ground state (J=0)                      rel 3.18%  abs 0.0100  leak 0.06%  bound 0.11%
+   C Haar-random Slater (dense long range)          rel 17.13%  abs 0.0102  leak 0.22%  bound 1.73%
+   C long-range dimers mixed with local thermal     rel 7.37%  abs 0.0102  leak 0.01%  bound 0.39%
+   D disordered ground state W=1                    rel 3.23%  abs 0.0101  leak 0.05%  bound 0.11%
+   D disordered ground state W=8                    rel 4.60%  abs 0.0096  leak 0.02%  bound 0.06%
+   F weak coherence (thermal beta=0.1, boosted)     rel 41.05%  abs 0.0102  leak 0.00%  bound 0.00%
+   R archived synthetic generator                   rel 4.88%  abs 0.0101  leak 0.01%  bound 0.05%
+Path-70 Random local phases (same control, A-optimal of 10) rank 478 / 478 cond 17.9
+   A thermal beta=0.5, boosted                      rel 10.43%  abs 0.0123  leak 0.00%  bound 0.00%
+   A thermal beta=2, boosted                        rel 4.34%  abs 0.0120  leak 0.02%  bound 0.15%
+   A thermal beta=10, boosted                       rel 3.81%  abs 0.0119  leak 0.15%  bound 1.02%
+   A thermal beta=2, equilibrium (J=0)              rel 4.33%  abs 0.0120  leak 0.02%  bound 0.15%
+   B Slater ground state, phase-imprinted           rel 3.79%  abs 0.0120  leak 0.16%  bound 1.46%
+   B Slater ground state (J=0)                      rel 3.78%  abs 0.0119  leak 0.15%  bound 1.46%
+   C Haar-random Slater (dense long range)          rel 20.72%  abs 0.0124  leak 1.91%  bound 23.18%
+   C long-range dimers mixed with local thermal     rel 8.86%  abs 0.0122  leak 0.02%  bound 5.27%
+   D disordered ground state W=1                    rel 3.85%  abs 0.0120  leak 0.21%  bound 1.45%
+   D disordered ground state W=8                    rel 5.41%  abs 0.0113  leak 0.22%  bound 0.76%
+   F weak coherence (thermal beta=0.1, boosted)     rel 49.44%  abs 0.0123  leak 0.00%  bound 0.00%
+   R archived synthetic generator                   rel 5.84%  abs 0.0121  leak 0.06%  bound 0.67%
+Path-70 Random global potentials and times (Kiser-inspired, A-optimal of 10) rank 478 / 478 cond 9.2
+   A thermal beta=0.5, boosted                      rel 15.00%  abs 0.0176  leak 0.00%  bound 0.02%
+   A thermal beta=2, boosted                        rel 6.25%  abs 0.0173  leak 0.23%  bound 1.38%
+   A thermal beta=10, boosted                       rel 5.67%  abs 0.0178  leak 1.49%  bound 9.10%
+   A thermal beta=2, equilibrium (J=0)              rel 6.23%  abs 0.0172  leak 0.36%  bound 1.38%
+   B Slater ground state, phase-imprinted           rel 5.97%  abs 0.0188  leak 2.34%  bound 13.07%
+   B Slater ground state (J=0)                      rel 6.19%  abs 0.0195  leak 3.01%  bound 13.07%
+   C Haar-random Slater (dense long range)          rel 36.17%  abs 0.0216  leak 20.76%  bound 207.46%
+   C long-range dimers mixed with local thermal     rel 12.73%  abs 0.0176  leak 0.23%  bound 47.17%
+   D disordered ground state W=1                    rel 5.87%  abs 0.0183  leak 2.05%  bound 12.96%
+   D disordered ground state W=8                    rel 8.02%  abs 0.0167  leak 2.17%  bound 6.83%
+   F weak coherence (thermal beta=0.1, boosted)     rel 71.02%  abs 0.0177  leak 0.00%  bound 0.00%
+   R archived synthetic generator                   rel 8.57%  abs 0.0178  leak 0.59%  bound 5.95%
+Cycle-70 SparseFFPC rank 490 / 490 cond 8.6
+   A thermal beta=0.5, boosted                      rel 8.71%  abs 0.0102  leak 0.00%  bound 0.00%
+   A thermal beta=2, boosted                        rel 3.67%  abs 0.0101  leak 0.01%  bound 0.01%
+   A thermal beta=10, boosted                       rel 3.24%  abs 0.0101  leak 0.05%  bound 0.08%
+   A thermal beta=2, equilibrium (J=0)              rel 3.67%  abs 0.0101  leak 0.01%  bound 0.01%
+   B Slater ground state, phase-imprinted           rel 3.22%  abs 0.0101  leak 0.06%  bound 0.11%
+   B Slater ground state (J=0)                      rel 3.22%  abs 0.0101  leak 0.06%  bound 0.11%
+   C Haar-random Slater (dense long range)          rel 17.76%  abs 0.0103  leak 0.20%  bound 1.77%
+   C long-range dimers mixed with local thermal     rel 7.43%  abs 0.0102  leak 0.01%  bound 0.39%
+   D disordered ground state W=1                    rel 3.27%  abs 0.0101  leak 0.05%  bound 0.11%
+   D disordered ground state W=8                    rel 5.01%  abs 0.0098  leak 0.02%  bound 0.07%
+   F weak coherence (thermal beta=0.1, boosted)     rel 41.18%  abs 0.0103  leak 0.00%  bound 0.00%
+   R archived synthetic generator                   rel 4.97%  abs 0.0102  leak 0.01%  bound 0.05%
+Cycle-70 Random local phases (same control, A-optimal of 10) rank 490 / 490 cond 16.8
+   A thermal beta=0.5, boosted                      rel 10.51%  abs 0.0124  leak 0.00%  bound 0.00%
+   A thermal beta=2, boosted                        rel 4.39%  abs 0.0121  leak 0.02%  bound 0.16%
+   A thermal beta=10, boosted                       rel 3.87%  abs 0.0120  leak 0.14%  bound 1.08%
+   A thermal beta=2, equilibrium (J=0)              rel 4.39%  abs 0.0121  leak 0.02%  bound 0.16%
+   B Slater ground state, phase-imprinted           rel 3.85%  abs 0.0120  leak 0.15%  bound 1.55%
+   B Slater ground state (J=0)                      rel 3.85%  abs 0.0120  leak 0.15%  bound 1.55%
+   C Haar-random Slater (dense long range)          rel 21.55%  abs 0.0125  leak 1.89%  bound 24.66%
+   C long-range dimers mixed with local thermal     rel 8.96%  abs 0.0123  leak 0.02%  bound 5.46%
+   D disordered ground state W=1                    rel 3.91%  abs 0.0120  leak 0.22%  bound 1.57%
+   D disordered ground state W=8                    rel 5.93%  abs 0.0115  leak 0.34%  bound 0.94%
+   F weak coherence (thermal beta=0.1, boosted)     rel 49.79%  abs 0.0124  leak 0.00%  bound 0.00%
+   R archived synthetic generator                   rel 5.97%  abs 0.0122  leak 0.06%  bound 0.69%
+Cycle-70 Random global potentials and times (Kiser-inspired, A-optimal of 10) rank 490 / 490 cond 7.7
+   A thermal beta=0.5, boosted                      rel 15.53%  abs 0.0183  leak 0.00%  bound 0.02%
+   A thermal beta=2, boosted                        rel 6.48%  abs 0.0178  leak 0.34%  bound 1.82%
+   A thermal beta=10, boosted                       rel 5.99%  abs 0.0186  leak 1.89%  bound 11.93%
+   A thermal beta=2, equilibrium (J=0)              rel 6.43%  abs 0.0177  leak 0.32%  bound 1.82%
+   B Slater ground state, phase-imprinted           rel 6.11%  abs 0.0191  leak 2.15%  bound 17.09%
+   B Slater ground state (J=0)                      rel 6.07%  abs 0.0190  leak 2.33%  bound 17.09%
+   C Haar-random Slater (dense long range)          rel 39.40%  abs 0.0228  leak 23.38%  bound 272.35%
+   C long-range dimers mixed with local thermal     rel 13.23%  abs 0.0182  leak 0.34%  bound 60.33%
+   D disordered ground state W=1                    rel 6.36%  abs 0.0196  leak 2.77%  bound 17.35%
+   D disordered ground state W=8                    rel 9.13%  abs 0.0178  leak 2.69%  bound 10.33%
+   F weak coherence (thermal beta=0.1, boosted)     rel 73.56%  abs 0.0183  leak 0.00%  bound 0.00%
+   R archived synthetic generator                   rel 9.00%  abs 0.0184  leak 0.70%  bound 7.61%
+Square-8x8 SparseFFPC rank 1172 / 1172 cond 25.5
+   A thermal beta=0.5, boosted                      rel 13.51%  abs 0.0146  leak 0.00%  bound 0.00%
+   A thermal beta=2, boosted                        rel 7.29%  abs 0.0144  leak 0.02%  bound 0.06%
+   A thermal beta=10, boosted                       rel 6.65%  abs 0.0144  leak 0.05%  bound 0.18%
+   A thermal beta=2, equilibrium (J=0)              rel 7.29%  abs 0.0144  leak 0.02%  bound 0.06%
+   B Slater ground state, phase-imprinted           rel 6.57%  abs 0.0144  leak 0.06%  bound 0.25%
+   B Slater ground state (J=0)                      rel 6.57%  abs 0.0144  leak 0.05%  bound 0.25%
+   C Haar-random Slater (dense long range)          rel 23.50%  abs 0.0147  leak 0.30%  bound 1.95%
+   C long-range dimers mixed with local thermal     rel 14.78%  abs 0.0146  leak 0.02%  bound 0.73%
+   D disordered ground state W=1                    rel 6.67%  abs 0.0143  leak 0.05%  bound 0.25%
+   D disordered ground state W=8                    rel 8.58%  abs 0.0135  leak 0.02%  bound 0.16%
+   F weak coherence (thermal beta=0.1, boosted)     rel 59.07%  abs 0.0147  leak 0.00%  bound 0.00%
+   R archived synthetic generator                   rel 10.86%  abs 0.0146  leak 0.01%  bound 0.06%
+Square-8x8 Random local phases (same control, A-optimal of 10) rank 1172 / 1172 cond 33.3
+   A thermal beta=0.5, boosted                      rel 14.53%  abs 0.0157  leak 0.00%  bound 0.02%
+   A thermal beta=2, boosted                        rel 7.84%  abs 0.0155  leak 0.05%  bound 0.43%
+   A thermal beta=10, boosted                       rel 7.16%  abs 0.0155  leak 0.14%  bound 1.26%
+   A thermal beta=2, equilibrium (J=0)              rel 7.84%  abs 0.0155  leak 0.05%  bound 0.43%
+   B Slater ground state, phase-imprinted           rel 7.07%  abs 0.0155  leak 0.19%  bound 1.70%
+   B Slater ground state (J=0)                      rel 7.07%  abs 0.0155  leak 0.19%  bound 1.70%
+   C Haar-random Slater (dense long range)          rel 25.35%  abs 0.0158  leak 1.68%  bound 13.59%
+   C long-range dimers mixed with local thermal     rel 15.91%  abs 0.0157  leak 0.48%  bound 5.10%
+   D disordered ground state W=1                    rel 7.18%  abs 0.0154  leak 0.24%  bound 1.74%
+   D disordered ground state W=8                    rel 9.22%  abs 0.0145  leak 0.21%  bound 1.14%
+   F weak coherence (thermal beta=0.1, boosted)     rel 63.59%  abs 0.0158  leak 0.00%  bound 0.00%
+   R archived synthetic generator                   rel 11.68%  abs 0.0157  leak 0.05%  bound 0.41%
+Square-8x8 Random global potentials and times (Kiser-inspired, A-optimal of 10) rank 1172 / 1172 cond 22.2
+   A thermal beta=0.5, boosted                      rel 34.71%  abs 0.0375  leak 0.06%  bound 0.49%
+   A thermal beta=2, boosted                        rel 18.84%  abs 0.0372  leak 1.71%  bound 13.38%
+   A thermal beta=10, boosted                       rel 17.89%  abs 0.0387  leak 5.26%  bound 39.58%
+   A thermal beta=2, equilibrium (J=0)              rel 18.87%  abs 0.0373  leak 1.69%  bound 13.38%
+   B Slater ground state, phase-imprinted           rel 17.78%  abs 0.0389  leak 5.90%  bound 53.41%
+   B Slater ground state (J=0)                      rel 17.88%  abs 0.0391  leak 6.01%  bound 53.41%
+   C Haar-random Slater (dense long range)          rel 76.51%  abs 0.0478  leak 47.09%  bound 425.69%
+   C long-range dimers mixed with local thermal     rel 47.81%  abs 0.0473  leak 29.08%  bound 159.70%
+   D disordered ground state W=1                    rel 18.41%  abs 0.0396  leak 6.59%  bound 54.54%
+   D disordered ground state W=8                    rel 23.63%  abs 0.0372  leak 4.04%  bound 35.74%
+   F weak coherence (thermal beta=0.1, boosted)     rel 151.65%  abs 0.0377  leak 0.00%  bound 0.00%
+   R archived synthetic generator                   rel 28.12%  abs 0.0377  leak 1.44%  bound 12.87%
+elapsed 95.60325145721436

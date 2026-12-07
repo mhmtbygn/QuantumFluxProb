@@ -1,0 +1,5 @@
+atlas N<=7, degeneracy > arboricity           n= 319  K proved  277  J proved  277  both 277
+random graphs N=8-12 with a=2, q=3            n=  60  K proved   53  J proved   53  both 53
+random 5-regular N=8-20                       n=   7  K proved    0  J proved    0  both 0
+random 6-regular N=8-20                       n=   7  K proved    0  J proved    0  both 0
+4-regular (degree theorem, control)           n=   4  K proved    4  J proved    4  both 4

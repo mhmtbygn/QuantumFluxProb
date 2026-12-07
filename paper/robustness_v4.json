@@ -1,0 +1,302 @@
+[
+ {
+  "case": "Chain-70, nominal model errors",
+  "settings": 25,
+  "rank": 478,
+  "columns": 478,
+  "cond": 8.555680337558604,
+  "time": 0.5499999999999999,
+  "variants": {
+   "nominal": {
+    "B Slater ground state, phase-imprinted": {
+     "rel": 3.1892063565825843,
+     "abs": 0.01005896171150157,
+     "bias": 0.06265630826889566,
+     "current": 4.82310512001275
+    },
+    "R archived synthetic generator": {
+     "rel": 4.956191755537775,
+     "abs": 0.010128027454933276,
+     "bias": 0.006491508314247702,
+     "current": 4.805618376643386
+    },
+    "F weak coherence (thermal beta=0.1, boosted)": {
+     "rel": 41.04707731397259,
+     "abs": 0.010235586435241736,
+     "bias": 0.0021123062508735624,
+     "current": 98.23759624701863
+    },
+    "C Haar-random Slater (dense long range)": {
+     "rel": 17.293811033190224,
+     "abs": 0.010240267203882115,
+     "bias": 0.22992048221794925,
+     "current": 17.176049299244273
+    }
+   },
+   "Hamiltonian error 0.01 (hopping and on-site)": {
+    "B Slater ground state, phase-imprinted": {
+     "rel": 3.2721549961127154,
+     "abs": 0.010320587048893918,
+     "bias": 0.7347126984889835,
+     "current": 4.917050922821031
+    },
+    "R archived synthetic generator": {
+     "rel": 5.009648532002951,
+     "abs": 0.010237266912645256,
+     "bias": 0.7292389447366278,
+     "current": 4.857694473049815
+    },
+    "F weak coherence (thermal beta=0.1, boosted)": {
+     "rel": 41.05357494293906,
+     "abs": 0.01023720669781005,
+     "bias": 0.7297397849177492,
+     "current": 98.24895199861919
+    },
+    "C Haar-random Slater (dense long range)": {
+     "rel": 17.31018529148598,
+     "abs": 0.010249962971916824,
+     "bias": 0.7877896737556968,
+     "current": 17.193763363232836
+    }
+   },
+   "Hamiltonian error 0.03 (hopping and on-site)": {
+    "B Slater ground state, phase-imprinted": {
+     "rel": 3.977423572198069,
+     "abs": 0.012545049441716225,
+     "bias": 2.3766501970709846,
+     "current": 5.9138188179609035
+    },
+    "R archived synthetic generator": {
+     "rel": 5.495540247430407,
+     "abs": 0.011230191496016208,
+     "bias": 2.373151132413554,
+     "current": 5.356781144165948
+    },
+    "F weak coherence (thermal beta=0.1, boosted)": {
+     "rel": 41.11578316149307,
+     "abs": 0.0102527190713981,
+     "bias": 2.375224074956987,
+     "current": 98.3742248086076
+    },
+    "C Haar-random Slater (dense long range)": {
+     "rel": 17.450998981446176,
+     "abs": 0.010333343656971703,
+     "bias": 2.351258070284477,
+     "current": 17.317406654579198
+    }
+   },
+   "mask phase error 0.02 rad": {
+    "B Slater ground state, phase-imprinted": {
+     "rel": 3.296956570096718,
+     "abs": 0.010398812806400995,
+     "bias": 0.8368423001562532,
+     "current": 5.019798937742078
+    },
+    "R archived synthetic generator": {
+     "rel": 5.0204124697336505,
+     "abs": 0.010259263127125436,
+     "bias": 0.8010872035888514,
+     "current": 4.866096782981456
+    },
+    "F weak coherence (thermal beta=0.1, boosted)": {
+     "rel": 41.05547680389746,
+     "abs": 0.010237680949900609,
+     "bias": 0.8295362641365166,
+     "current": 98.26458686948189
+    },
+    "C Haar-random Slater (dense long range)": {
+     "rel": 17.324196602336116,
+     "abs": 0.01025825955655665,
+     "bias": 1.049714673363321,
+     "current": 17.203917638780155
+    }
+   },
+   "mask phase error 0.05 rad": {
+    "B Slater ground state, phase-imprinted": {
+     "rel": 3.7739437613533338,
+     "abs": 0.011903261047520236,
+     "bias": 2.021027845741004,
+     "current": 5.821470914360156
+    },
+    "R archived synthetic generator": {
+     "rel": 5.4148823351842905,
+     "abs": 0.011065366245101836,
+     "bias": 2.1796763731539355,
+     "current": 5.247317288070125
+    },
+    "F weak coherence (thermal beta=0.1, boosted)": {
+     "rel": 41.10008290236332,
+     "abs": 0.010248804021414176,
+     "bias": 2.089385089700806,
+     "current": 98.40290364968693
+    },
+    "C Haar-random Slater (dense long range)": {
+     "rel": 17.501896660984688,
+     "abs": 0.010363481943872816,
+     "bias": 2.7020294599034536,
+     "current": 17.383604094350176
+    }
+   },
+   "evolution-time error 0.01 (relative)": {
+    "B Slater ground state, phase-imprinted": {
+     "rel": 3.1994005277827573,
+     "abs": 0.01009111478230283,
+     "bias": 0.2740747804243754,
+     "current": 4.8495676141949176
+    },
+    "R archived synthetic generator": {
+     "rel": 4.96235215136663,
+     "abs": 0.01014061628546393,
+     "bias": 0.2619301293612355,
+     "current": 4.811345936061142
+    },
+    "F weak coherence (thermal beta=0.1, boosted)": {
+     "rel": 41.04785169144047,
+     "abs": 0.010235779535652892,
+     "bias": 0.2630094989643608,
+     "current": 98.24084215249111
+    },
+    "C Haar-random Slater (dense long range)": {
+     "rel": 17.295951542832995,
+     "abs": 0.010241534674114813,
+     "bias": 0.3602254370417667,
+     "current": 17.177694981132046
+    }
+   },
+   "evolution-time error 0.03 (relative)": {
+    "B Slater ground state, phase-imprinted": {
+     "rel": 3.2842112420488263,
+     "abs": 0.010358613223025132,
+     "bias": 0.7967519654497064,
+     "current": 5.044845785934023
+    },
+    "R archived synthetic generator": {
+     "rel": 5.015477228384615,
+     "abs": 0.010249177912035867,
+     "bias": 0.7816170228268691,
+     "current": 4.861088187439057
+    },
+    "F weak coherence (thermal beta=0.1, boosted)": {
+     "rel": 41.054394760551574,
+     "abs": 0.01023741112927224,
+     "bias": 0.7842755485632326,
+     "current": 98.26852804190997
+    },
+    "C Haar-random Slater (dense long range)": {
+     "rel": 17.312906475728077,
+     "abs": 0.010251574279782778,
+     "bias": 0.849890087694308,
+     "current": 17.19243266303061
+    }
+   }
+  }
+ },
+ {
+  "case": "Ring-70 with flux 1.3 (complex hopping)",
+  "settings": 25,
+  "rank": 490,
+  "columns": 490,
+  "cond": 8.574410536017929,
+  "time": 0.5499999999999999,
+  "variants": {
+   "nominal": {
+    "B Slater ground state, phase-imprinted": {
+     "rel": 3.224835745530661,
+     "abs": 0.010084974467929367,
+     "bias": 0.059290971627569196,
+     "current": 4.928773822435048
+    },
+    "R archived synthetic generator": {
+     "rel": 4.980621429153043,
+     "abs": 0.010157043578131778,
+     "bias": 0.00642172154208887,
+     "current": 4.838402471810052
+    },
+    "F weak coherence (thermal beta=0.1, boosted)": {
+     "rel": 41.17943055962824,
+     "abs": 0.010268341370394838,
+     "bias": 0.002122673937483518,
+     "current": 97.58045985241392
+    },
+    "C Haar-random Slater (dense long range)": {
+     "rel": 17.367121588736733,
+     "abs": 0.010272655466265025,
+     "bias": 0.2208953643868095,
+     "current": 17.31264980979216
+    }
+   }
+  }
+ },
+ {
+  "case": "Uniform ring-70 (degenerate spectrum)",
+  "settings": 25,
+  "rank": 490,
+  "columns": 490,
+  "cond": 9.061067952737726,
+  "time": 0.5499999999999999,
+  "variants": {
+   "nominal": {
+    "B Slater ground state, phase-imprinted": {
+     "rel": 3.1519241175873027,
+     "abs": 0.010036254911100434,
+     "bias": 0.05837088462432525,
+     "current": 4.804373361066408
+    },
+    "R archived synthetic generator": {
+     "rel": 4.976380010155116,
+     "abs": 0.010148393999317598,
+     "bias": 0.006332890934932077,
+     "current": 4.834939509654075
+    },
+    "F weak coherence (thermal beta=0.1, boosted)": {
+     "rel": 41.14730175806179,
+     "abs": 0.010261193796960931,
+     "bias": 0.002119404557499779,
+     "current": 92.3595791248787
+    },
+    "C Haar-random Slater (dense long range)": {
+     "rel": 17.35538510128233,
+     "abs": 0.010265713331876938,
+     "bias": 0.2183140704820419,
+     "current": 17.30022037286579
+    }
+   }
+  }
+ },
+ {
+  "case": "Triangular lattice 30 sites with flux, L=2",
+  "settings": 49,
+  "rank": 378,
+  "columns": 378,
+  "cond": 7.590477130753401,
+  "time": 0.35,
+  "variants": {
+   "nominal": {
+    "B Slater ground state, phase-imprinted": {
+     "rel": 8.275366641740831,
+     "abs": 0.016022014010121665,
+     "bias": 0.45672401148804354,
+     "current": 10.269654952877962
+    },
+    "R archived synthetic generator": {
+     "rel": 14.061458292609,
+     "abs": 0.0161605142302165,
+     "bias": 0.09731153429032574,
+     "current": 14.299933128207346
+    },
+    "F weak coherence (thermal beta=0.1, boosted)": {
+     "rel": 65.69601162812062,
+     "abs": 0.01627470500100304,
+     "bias": 0.003713979781410423,
+     "current": 82.76399681917844
+    },
+    "C Haar-random Slater (dense long range)": {
+     "rel": 17.583524533024274,
+     "abs": 0.016423927951591116,
+     "bias": 2.125732023588916,
+     "current": 18.709817608887423
+    }
+   }
+  }
+ }
+]

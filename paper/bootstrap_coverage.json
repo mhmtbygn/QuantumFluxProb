@@ -1,0 +1,3622 @@
+{
+ "families": {
+  "atlas N<=7, degeneracy > arboricity": {
+   "count": 319,
+   "proved_K": 277,
+   "proved_J": 277,
+   "proved_both": 277,
+   "records": [
+    {
+     "N": 4,
+     "E": 6,
+     "a": 2,
+     "q": 3,
+     "Delta": 3,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 5,
+     "E": 7,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 5,
+     "E": 8,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 5,
+     "E": 8,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 5,
+     "E": 10,
+     "a": 3,
+     "q": 4,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 8,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 8,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 8,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 9,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 9,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 9,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 9,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 9,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 9,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 9,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 9,
+     "a": 2,
+     "q": 3,
+     "Delta": 3,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 9,
+     "a": 2,
+     "q": 3,
+     "Delta": 3,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 6,
+     "E": 11,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 12,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 12,
+     "a": 3,
+     "q": 4,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 13,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 13,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 6,
+     "E": 14,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 6,
+     "E": 15,
+     "a": 3,
+     "q": 5,
+     "Delta": 5,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 9,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 9,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 9,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 9,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 9,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 9,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 9,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 10,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 11,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 13,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 13,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 13,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 13,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 13,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 13,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 14,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 14,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 14,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 14,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 14,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 14,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 14,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 14,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 14,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 14,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 14,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 14,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 14,
+     "a": 3,
+     "q": 4,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 14,
+     "a": 3,
+     "q": 4,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 15,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 15,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 15,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 15,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 15,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 15,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 15,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 15,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 15,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 15,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 15,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 15,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 15,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 15,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 15,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 15,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 15,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 15,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 15,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 15,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 15,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 15,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 16,
+     "a": 3,
+     "q": 5,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 16,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 16,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 16,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 16,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 16,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 16,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 16,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 16,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 16,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 16,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 16,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 16,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 16,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 16,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 16,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 16,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 16,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 16,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 16,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 16,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 17,
+     "a": 3,
+     "q": 5,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 17,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 17,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 17,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 17,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 17,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 17,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 17,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 17,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 17,
+     "a": 3,
+     "q": 4,
+     "Delta": 5,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 18,
+     "a": 3,
+     "q": 5,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 18,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 18,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 18,
+     "a": 3,
+     "q": 4,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 18,
+     "a": 3,
+     "q": 5,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 19,
+     "a": 4,
+     "q": 5,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 19,
+     "a": 4,
+     "q": 5,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 7,
+     "E": 20,
+     "a": 4,
+     "q": 5,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 7,
+     "E": 21,
+     "a": 4,
+     "q": 6,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    }
+   ],
+   "seconds": 5.6
+  },
+  "random graphs N=8-12 with a=2, q=3": {
+   "count": 60,
+   "proved_K": 53,
+   "proved_J": 53,
+   "proved_both": 53,
+   "records": [
+    {
+     "N": 10,
+     "E": 17,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 11,
+     "E": 19,
+     "a": 2,
+     "q": 3,
+     "Delta": 7,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 11,
+     "E": 19,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 8,
+     "E": 13,
+     "a": 2,
+     "q": 3,
+     "Delta": 7,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 11,
+     "E": 19,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 12,
+     "E": 18,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 11,
+     "E": 19,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 12,
+     "E": 21,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 11,
+     "E": 18,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 8,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 8,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 8,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 8,
+     "E": 13,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 9,
+     "E": 15,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 10,
+     "E": 17,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 9,
+     "E": 15,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 12,
+     "E": 20,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 12,
+     "E": 21,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 11,
+     "E": 19,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 12,
+     "E": 19,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 10,
+     "E": 16,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 8,
+     "E": 13,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 8,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 10,
+     "E": 16,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 10,
+     "E": 17,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 12,
+     "E": 17,
+     "a": 2,
+     "q": 3,
+     "Delta": 7,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 9,
+     "E": 14,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 8,
+     "E": 13,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 11,
+     "E": 19,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 12,
+     "E": 17,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 9,
+     "E": 15,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 10,
+     "E": 14,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 10,
+     "E": 17,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 12,
+     "E": 21,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 10,
+     "E": 16,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 8,
+     "E": 12,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 12,
+     "E": 19,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 11,
+     "E": 19,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 11,
+     "E": 19,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 11,
+     "E": 19,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 12,
+     "E": 21,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 11,
+     "E": 16,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 8,
+     "E": 13,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 11,
+     "E": 18,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 10,
+     "E": 15,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 10,
+     "E": 16,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 12,
+     "E": 18,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 8,
+     "E": 13,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 10,
+     "E": 16,
+     "a": 2,
+     "q": 3,
+     "Delta": 7,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 11,
+     "E": 17,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 12,
+     "E": 21,
+     "a": 2,
+     "q": 3,
+     "Delta": 7,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 11,
+     "E": 19,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 8,
+     "E": 13,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 12,
+     "E": 20,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 10,
+     "E": 17,
+     "a": 2,
+     "q": 3,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 9,
+     "E": 15,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 11,
+     "E": 19,
+     "a": 2,
+     "q": 3,
+     "Delta": 6,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 9,
+     "E": 15,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 12,
+     "E": 20,
+     "a": 2,
+     "q": 3,
+     "Delta": 7,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 9,
+     "E": 14,
+     "a": 2,
+     "q": 3,
+     "Delta": 5,
+     "K": null,
+     "J": null
+    }
+   ],
+   "seconds": 3.9
+  },
+  "random 5-regular N=8-20": {
+   "count": 7,
+   "proved_K": 0,
+   "proved_J": 0,
+   "proved_both": 0,
+   "records": [
+    {
+     "N": 8,
+     "E": 20,
+     "a": 3,
+     "q": 5,
+     "Delta": 5,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 10,
+     "E": 25,
+     "a": 3,
+     "q": 5,
+     "Delta": 5,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 12,
+     "E": 30,
+     "a": 3,
+     "q": 5,
+     "Delta": 5,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 14,
+     "E": 35,
+     "a": 3,
+     "q": 5,
+     "Delta": 5,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 16,
+     "E": 40,
+     "a": 3,
+     "q": 5,
+     "Delta": 5,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 18,
+     "E": 45,
+     "a": 3,
+     "q": 5,
+     "Delta": 5,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 20,
+     "E": 50,
+     "a": 3,
+     "q": 5,
+     "Delta": 5,
+     "K": null,
+     "J": null
+    }
+   ],
+   "seconds": 5.6
+  },
+  "random 6-regular N=8-20": {
+   "count": 7,
+   "proved_K": 0,
+   "proved_J": 0,
+   "proved_both": 0,
+   "records": [
+    {
+     "N": 8,
+     "E": 24,
+     "a": 4,
+     "q": 6,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 10,
+     "E": 30,
+     "a": 4,
+     "q": 6,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 12,
+     "E": 36,
+     "a": 4,
+     "q": 6,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 14,
+     "E": 42,
+     "a": 4,
+     "q": 6,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 16,
+     "E": 48,
+     "a": 4,
+     "q": 6,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 18,
+     "E": 54,
+     "a": 4,
+     "q": 6,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    },
+    {
+     "N": 20,
+     "E": 60,
+     "a": 4,
+     "q": 6,
+     "Delta": 6,
+     "K": null,
+     "J": null
+    }
+   ],
+   "seconds": 10.2
+  },
+  "4-regular (degree theorem, control)": {
+   "count": 4,
+   "proved_K": 4,
+   "proved_J": 4,
+   "proved_both": 4,
+   "records": [
+    {
+     "N": 8,
+     "E": 16,
+     "a": 3,
+     "q": 4,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 10,
+     "E": 20,
+     "a": 3,
+     "q": 4,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 14,
+     "E": 28,
+     "a": 3,
+     "q": 4,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    },
+    {
+     "N": 20,
+     "E": 40,
+     "a": 3,
+     "q": 4,
+     "Delta": 4,
+     "K": "one midpoint constraint",
+     "J": "one midpoint constraint"
+    }
+   ],
+   "seconds": 0.0
+  }
+ }
+}

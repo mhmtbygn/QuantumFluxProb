@@ -1,0 +1,18 @@
+uniform ring C4 {'N': 4, 'invisible_dim': 8, 'old_lower_bound': 2, 'new_lower_bound': 4, 'valid_new': True, 'strict_improvement': True}
+uniform ring C5 {'N': 5, 'invisible_dim': 4, 'old_lower_bound': 4, 'new_lower_bound': 4, 'valid_new': True, 'strict_improvement': False}
+uniform ring C6 {'N': 6, 'invisible_dim': 17, 'old_lower_bound': 4, 'new_lower_bound': 4, 'valid_new': True, 'strict_improvement': False}
+uniform ring C8 {'N': 8, 'invisible_dim': 32, 'old_lower_bound': 6, 'new_lower_bound': 8, 'valid_new': True, 'strict_improvement': True}
+uniform ring C10 {'N': 10, 'invisible_dim': 49, 'old_lower_bound': 8, 'new_lower_bound': 8, 'valid_new': True, 'strict_improvement': False}
+uniform ring C12 {'N': 12, 'invisible_dim': 72, 'old_lower_bound': 10, 'new_lower_bound': 12, 'valid_new': True, 'strict_improvement': True}
+uniform path P4 {'N': 4, 'invisible_dim': 6, 'old_lower_bound': 0, 'new_lower_bound': 0, 'valid_new': True, 'strict_improvement': False}
+uniform path P6 {'N': 6, 'invisible_dim': 15, 'old_lower_bound': 0, 'new_lower_bound': 0, 'valid_new': True, 'strict_improvement': False}
+uniform path P9 {'N': 9, 'invisible_dim': 36, 'old_lower_bound': 0, 'new_lower_bound': 0, 'valid_new': True, 'strict_improvement': False}
+complete K5 {'N': 5, 'invisible_dim': 12, 'old_lower_bound': 12, 'new_lower_bound': 12, 'valid_new': True, 'strict_improvement': False}
+complete K7 {'N': 7, 'invisible_dim': 30, 'old_lower_bound': 30, 'new_lower_bound': 30, 'valid_new': True, 'strict_improvement': False}
+hypercube Q3 {'N': 8, 'invisible_dim': 44, 'old_lower_bound': 26, 'new_lower_bound': 28, 'valid_new': True, 'strict_improvement': True}
+star K1,5 {'N': 6, 'invisible_dim': 20, 'old_lower_bound': 16, 'new_lower_bound': 18, 'valid_new': True, 'strict_improvement': True}
+2x4 grid {'N': 8, 'invisible_dim': 34, 'old_lower_bound': 0, 'new_lower_bound': 0, 'valid_new': True, 'strict_improvement': False}
+Petersen {'N': 10, 'invisible_dim': 54, 'old_lower_bound': 52, 'new_lower_bound': 54, 'valid_new': True, 'strict_improvement': True}
+six-site obstruction {'N': 6, 'invisible_dim': 19, 'old_lower_bound': 4, 'new_lower_bound': 4, 'valid_new': True, 'strict_improvement': False}
+{'cases': 71, 'all_within_bounds': True, 'lower_attained': 59, 'above_geometric': 0, 'never': 10}
+[{'graph': 'six-site', 'variant': 'delta=0', 'i': 0, 'k': 0, 'l': 3, 'lower': None, 'nu': None, 'upper': 3, 'ok': True}, {'graph': 'six-site', 'variant': 'delta=0', 'i': 1, 'k': 0, 'l': 3, 'lower': None, 'nu': None, 'upper': 3, 'ok': True}, {'graph': 'six-site', 'variant': 'delta=0', 'i': 2, 'k': 0, 'l': 3, 'lower': None, 'nu': None, 'upper': 3, 'ok': True}, {'graph': 'six-site', 'variant': 'delta=0', 'i': 3, 'k': 0, 'l': 3, 'lower': None, 'nu': None, 'upper': 3, 'ok': True}, {'graph': 'six-site', 'variant': 'delta=0', 'i': 4, 'k': 0, 'l': 3, 'lower': None, 'nu': None, 'upper': 3, 'ok': True}, {'graph': 'six-site', 'variant': 'delta=0', 'i': 5, 'k': 0, 'l': 3, 'lower': None, 'nu': None, 'upper': 3, 'ok': True}, {'graph': 'six-site', 'variant': 'delta=1', 'i': 0, 'k': 0, 'l': 3, 'lower': None, 'nu': None, 'upper': 7, 'ok': True}, {'graph': 'six-site', 'variant': 'delta=1', 'i': 1, 'k': 0, 'l': 3, 'lower': None, 'nu': None, 'upper': 7, 'ok': True}, {'graph': 'six-site', 'variant': 'delta=1', 'i': 2, 'k': 0, 'l': 3, 'lower': None, 'nu': None, 'upper': 7, 'ok': True}, {'graph': 'six-site', 'variant': 'delta=1', 'i': 3, 'k': 0, 'l': 3, 'lower': None, 'nu': None, 'upper': 7, 'ok': True}, {'graph': 'six-site', 'variant': 'delta=1', 'i': 4, 'k': 0, 'l': 3, 'lower': None, 'nu': 4, 'upper': 7, 'ok': True}, {'graph': 'six-site', 'variant': 'delta=1', 'i': 5, 'k': 0, 'l': 3, 'lower': None, 'nu': 4, 'upper': 7, 'ok': True}]

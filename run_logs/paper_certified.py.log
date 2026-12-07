@@ -1,0 +1,14 @@
+Path-70 SparseFFPC                           smin 0.584(>=0.584) cond 8.6 leak 0.0031(<=0.0245) worst-case leak 0.018 per-edge cert 0.0772  rel Slater 5.75% Haar 0.00%
+Path-70 Random local, A-optimal of 200       smin 0.305(>=0.305) cond 16.4 leak 0.0470(<=0.2255) worst-case leak 0.197 per-edge cert 0.1233  rel Slater 6.84% Haar 0.00%
+Path-70 Random local, D-optimal of 200       smin 0.305(>=0.305) cond 16.4 leak 0.0470(<=0.2255) worst-case leak 0.197 per-edge cert 0.1233  rel Slater 6.84% Haar 0.00%
+Path-70 Random local, leakage-optimal of 200 smin 0.279(>=0.279) cond 18.0 leak 0.0372(<=0.2078) worst-case leak 0.185 per-edge cert 0.1270  rel Slater 7.09% Haar 0.00%
+Square-8x8 SparseFFPC                           smin 0.353(>=0.353) cond 25.5 leak 0.0054(<=0.0462) worst-case leak 0.040 per-edge cert 0.1664  rel Slater 11.99% Haar 0.00%
+Square-8x8 Random local, A-optimal of 200       smin 0.239(>=0.239) cond 37.7 leak 0.0457(<=0.3120) worst-case leak 0.474 per-edge cert 0.2539  rel Slater 13.56% Haar 0.00%
+Square-8x8 Random local, D-optimal of 200       smin 0.232(>=0.232) cond 38.8 leak 0.0460(<=0.3126) worst-case leak 0.476 per-edge cert 0.2551  rel Slater 13.56% Haar 0.00%
+Square-8x8 Random local, leakage-optimal of 200 smin 0.240(>=0.240) cond 37.5 leak 0.0485(<=0.3078) worst-case leak 0.472 per-edge cert 0.2557  rel Slater 13.61% Haar 0.00%
+L 1 {'L': 1, 'settings': 9, 'identifiable': True, 'worst_case_leak': 1.590628795468152, 'hoeffding': 8.16999618342759, 'per_edge_certificate': 1.175041164734632}
+L 2 {'L': 2, 'settings': 9, 'identifiable': True, 'worst_case_leak': 0.16083006558723373, 'hoeffding': 0.6791376091203782, 'per_edge_certificate': 0.10112022508414574}
+L 3 {'L': 3, 'settings': 25, 'identifiable': True, 'worst_case_leak': 0.018231776086468216, 'hoeffding': 0.6165162429313055, 'per_edge_certificate': 0.07641468176395673}
+L 4 {'L': 4, 'settings': 25, 'identifiable': True, 'worst_case_leak': 0.0018896008751965734, 'hoeffding': 0.5877006311675244, 'per_edge_certificate': 0.07097832305549959}
+L 5 {'L': 5, 'settings': 49, 'identifiable': True, 'worst_case_leak': 0.0001649953246227847, 'hoeffding': 0.5868961526585739, 'per_edge_certificate': 0.07067385711346812}
+tail {'x': 1.1133413200758313, 'max_entry_bound': 2.0, 'median_entry_bound': 1.1455784402703012e-14}

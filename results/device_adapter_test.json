@@ -1,0 +1,50 @@
+{
+  "design": "trotter",
+  "provenance": "externally supplied counts; provenance not independently verified",
+  "metadata": {},
+  "source_label": "simulated",
+  "total_shots": 50000,
+  "shots_per_setting": [
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000,
+    2000
+  ],
+  "single_excitation_fraction": 1.0,
+  "reference_relative_rmse_pct": 1.6351358505100533,
+  "estimates": [
+    [
+      0.0016277898586939499,
+      -0.2531012844795617
+    ],
+    [
+      0.0014274401364368805,
+      -0.255728651019799
+    ],
+    [
+      -0.0008772742220114038,
+      -0.2485036727387265
+    ]
+  ]
+}

@@ -1,0 +1,192 @@
+{
+ "table1": {
+  "certificates_verified": 39,
+  "graphs": [
+   {
+    "graph": "Cycle C6",
+    "N": 6,
+    "M": 6,
+    "a": 2,
+    "degeneracy": 2,
+    "mK": 2,
+    "mJ": 1,
+    "mD": 2
+   },
+   {
+    "graph": "K4",
+    "N": 4,
+    "M": 6,
+    "a": 2,
+    "degeneracy": 3,
+    "mK": 2,
+    "mJ": 1,
+    "mD": 3
+   },
+   {
+    "graph": "K5",
+    "N": 5,
+    "M": 10,
+    "a": 3,
+    "degeneracy": 4,
+    "mK": 3,
+    "mJ": 2,
+    "mD": 4
+   },
+   {
+    "graph": "K6",
+    "N": 6,
+    "M": 15,
+    "a": 3,
+    "degeneracy": 5,
+    "mK": 3,
+    "mJ": 2,
+    "mD": 5
+   },
+   {
+    "graph": "K7",
+    "N": 7,
+    "M": 21,
+    "a": 4,
+    "degeneracy": 6,
+    "mK": 4,
+    "mJ": 3,
+    "mD": 6
+   },
+   {
+    "graph": "K8",
+    "N": 8,
+    "M": 28,
+    "a": 4,
+    "degeneracy": 7,
+    "mK": 4,
+    "mJ": 3,
+    "mD": 7
+   },
+   {
+    "graph": "K3,3",
+    "N": 6,
+    "M": 9,
+    "a": 2,
+    "degeneracy": 3,
+    "mK": 2,
+    "mJ": 1,
+    "mD": 2
+   },
+   {
+    "graph": "K4,4",
+    "N": 8,
+    "M": 16,
+    "a": 3,
+    "degeneracy": 4,
+    "mK": 3,
+    "mJ": 2,
+    "mD": 3
+   },
+   {
+    "graph": "3x3 grid",
+    "N": 9,
+    "M": 12,
+    "a": 2,
+    "degeneracy": 2,
+    "mK": 2,
+    "mJ": 1,
+    "mD": 2
+   },
+   {
+    "graph": "4x4 grid",
+    "N": 16,
+    "M": 24,
+    "a": 2,
+    "degeneracy": 2,
+    "mK": 2,
+    "mJ": 1,
+    "mD": 2
+   },
+   {
+    "graph": "Petersen",
+    "N": 10,
+    "M": 15,
+    "a": 2,
+    "degeneracy": 3,
+    "mK": 2,
+    "mJ": 1,
+    "mD": 2
+   },
+   {
+    "graph": "Wheel W7",
+    "N": 7,
+    "M": 12,
+    "a": 2,
+    "degeneracy": 3,
+    "mK": 2,
+    "mJ": 1,
+    "mD": 3
+   },
+   {
+    "graph": "K5 + tail",
+    "N": 15,
+    "M": 20,
+    "a": 3,
+    "degeneracy": 4,
+    "mK": 3,
+    "mJ": 2,
+    "mD": 4
+   }
+  ]
+ },
+ "k4_equations": "equations (102) and (103) reproduced entry by entry; rank 6 over ZZ",
+ "atlas": {
+  "graphs": 995,
+  "by_N": {
+   "2": 1,
+   "3": 2,
+   "4": 6,
+   "5": 21,
+   "6": 112,
+   "7": 853
+  },
+  "degeneracy_exceeds_arboricity": 319,
+  "statement": "m^K = a(G) and m^J = a(G)-1 for every connected graph with 2<=N<=7"
+ },
+ "complete_currents": {
+  "N": [
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16
+  ],
+  "profiles": "ceil(N/2)-1 plus baseline"
+ },
+ "quench_currents": {
+  "named": [
+   "C6",
+   "K4",
+   "K5",
+   "K6",
+   "K7",
+   "K8",
+   "K9",
+   "K10",
+   "K11",
+   "K12",
+   "K13",
+   "K14",
+   "K15",
+   "K16",
+   "K33",
+   "K44",
+   "grid3",
+   "grid4",
+   "Petersen",
+   "W7",
+   "K5tail"
+  ],
+  "atlas_graphs": 995,
+  "statement": "third-derivative quench current map with a(G)-1 profiles plus baseline is injective"
+ },
+ "invariances": "edge-orientation flips and global phase shifts leave ranks/matrices unchanged"
+}

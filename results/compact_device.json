@@ -1,0 +1,102 @@
+{
+  "source": "simulation only; identical error parameters and shots",
+  "givens_rotations": 6,
+  "records": [
+    {
+      "design": "original_trotter",
+      "scenario": "ideal",
+      "settings": 25,
+      "shots": 50000,
+      "gates_per_circuit": 607,
+      "cx_per_circuit": 172,
+      "bias_pct": 3.915543179268989e-12,
+      "mean_rmse_pct": 1.4567845186414834,
+      "sd_rmse_pct": 0.3977761934829353,
+      "single_excitation_probability": 0.9999999999999997
+    },
+    {
+      "design": "original_trotter",
+      "scenario": "low",
+      "settings": 25,
+      "shots": 50000,
+      "gates_per_circuit": 607,
+      "cx_per_circuit": 172,
+      "bias_pct": 14.743378598366402,
+      "mean_rmse_pct": 14.866072166177757,
+      "sd_rmse_pct": 0.6184068262181527,
+      "single_excitation_probability": 0.832497227918195
+    },
+    {
+      "design": "original_trotter",
+      "scenario": "moderate",
+      "settings": 25,
+      "shots": 50000,
+      "gates_per_circuit": 607,
+      "cx_per_circuit": 172,
+      "bias_pct": 46.03101345487428,
+      "mean_rmse_pct": 46.030732849983686,
+      "sd_rmse_pct": 0.7027162754134346,
+      "single_excitation_probability": 0.5591249552703225
+    },
+    {
+      "design": "original_trotter",
+      "scenario": "high",
+      "settings": 25,
+      "shots": 50000,
+      "gates_per_circuit": 607,
+      "cx_per_circuit": 172,
+      "bias_pct": 75.78278205288727,
+      "mean_rmse_pct": 75.72810339742756,
+      "sd_rmse_pct": 0.7760612882411634,
+      "single_excitation_probability": 0.37464140856541944
+    },
+    {
+      "design": "compact_exact",
+      "scenario": "ideal",
+      "settings": 25,
+      "shots": 50000,
+      "gates_per_circuit": 147,
+      "cx_per_circuit": 36,
+      "bias_pct": 2.0190413302143986e-13,
+      "mean_rmse_pct": 1.4621490685550915,
+      "sd_rmse_pct": 0.47596875962859103,
+      "single_excitation_probability": 1.0
+    },
+    {
+      "design": "compact_exact",
+      "scenario": "low",
+      "settings": 25,
+      "shots": 50000,
+      "gates_per_circuit": 147,
+      "cx_per_circuit": 36,
+      "bias_pct": 5.128754997146419,
+      "mean_rmse_pct": 5.489118485929742,
+      "sd_rmse_pct": 0.5686481417036562,
+      "single_excitation_probability": 0.9301575313289264
+    },
+    {
+      "design": "compact_exact",
+      "scenario": "moderate",
+      "settings": 25,
+      "shots": 50000,
+      "gates_per_circuit": 147,
+      "cx_per_circuit": 36,
+      "bias_pct": 16.226612085192663,
+      "mean_rmse_pct": 16.274522419700457,
+      "sd_rmse_pct": 0.6044415715538385,
+      "single_excitation_probability": 0.8116208159463655
+    },
+    {
+      "design": "compact_exact",
+      "scenario": "high",
+      "settings": 25,
+      "shots": 50000,
+      "gates_per_circuit": 147,
+      "cx_per_circuit": 36,
+      "bias_pct": 31.88596013730629,
+      "mean_rmse_pct": 32.00126729699044,
+      "sd_rmse_pct": 0.772958197034377,
+      "single_excitation_probability": 0.6714173517638707
+    }
+  ]
+}

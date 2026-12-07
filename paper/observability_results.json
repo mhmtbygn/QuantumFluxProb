@@ -1,0 +1,74 @@
+[
+ {
+  "name": "counterexample K3",
+  "N": 3,
+  "dimO": 9,
+  "dimO_spectral": 9,
+  "invisible": 0,
+  "lower_bound": 0
+ },
+ {
+  "name": "uniform ring C4",
+  "N": 4,
+  "dimO": 8,
+  "dimO_spectral": 8,
+  "invisible": 8,
+  "lower_bound": 2
+ },
+ {
+  "name": "uniform ring C5",
+  "N": 5,
+  "dimO": 21,
+  "dimO_spectral": 21,
+  "invisible": 4,
+  "lower_bound": 4
+ },
+ {
+  "name": "uniform ring C6",
+  "N": 6,
+  "dimO": 19,
+  "dimO_spectral": 19,
+  "invisible": 17,
+  "lower_bound": 4
+ },
+ {
+  "name": "ring C6 flux 0.7",
+  "N": 6,
+  "dimO": 31,
+  "dimO_spectral": 31,
+  "invisible": 5,
+  "lower_bound": 0
+ },
+ {
+  "name": "uniform path P4",
+  "N": 4,
+  "dimO": 10,
+  "dimO_spectral": 10,
+  "invisible": 6,
+  "lower_bound": 0
+ },
+ {
+  "name": "uniform path P6",
+  "N": 6,
+  "dimO": 21,
+  "dimO_spectral": 21,
+  "invisible": 15,
+  "lower_bound": 0
+ },
+ {
+  "name": "random-weight ring C6",
+  "N": 6,
+  "dimO": 36,
+  "dimO_spectral": 36,
+  "invisible": 0,
+  "lower_bound": 0
+ },
+ {
+  "name": "square flux pi",
+  "N": 4,
+  "dimO": 9,
+  "dimO_spectral": 9,
+  "invisible": 7,
+  "lower_bound": 4
+ }
+]

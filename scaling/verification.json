@@ -1,0 +1,9 @@
+{
+  "new_scripts_run": {
+    "scale_benchmark.py": "PASS",
+    "robustness.py": "PASS",
+    "full_comparison.py": "PASS",
+    "subcubic_certificates.py": "PASS"
+  },
+  "note": "Old eight scripts were not rerun during this revision."
+}

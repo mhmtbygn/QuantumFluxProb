@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "QuantumFluxProb: permanent quantum invisibility in site populations and its removal by diagonal control (code and certificates)"
+version: "6.1.0"
+date-released: "2026-12-06"
+authors:
+  - family-names: Tuncer
+    given-names: Türker
+  - family-names: Dogan
+    given-names: Sengul
+  - family-names: Baygin
+    given-names: Mehmet
+  - family-names: Doğru
+    given-names: Mahmut
+license: "MIT"
+repository-code: "https://github.com/mhmtbygn/QuantumFluxProb"

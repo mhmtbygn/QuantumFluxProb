@@ -1,0 +1,20 @@
+{
+  "source": "arXiv:2509.24636v2 Sec. VII.1-2",
+  "prime": 1000003,
+  "results": {
+    "unitary": {
+      "rank_mod_prime": 247,
+      "exact_rational_rank": 247,
+      "dimension": 256,
+      "nonobservable_exact": 9,
+      "reported_rank": 246
+    },
+    "dissipative": {
+      "rank_mod_prime": 256,
+      "exact_rational_rank": 256,
+      "dimension": 256,
+      "nonobservable_exact": 0,
+      "reported_rank": 256
+    }
+  }
+}

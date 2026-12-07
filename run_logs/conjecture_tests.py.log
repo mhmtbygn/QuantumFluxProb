@@ -1,0 +1,10 @@
+{
+ "graphs": 995,
+ "search_failures": [],
+ "coverage": {
+  "forest or unicyclic (Thm 4)": 78,
+  "degeneracy = arboricity (Thm 5)": 598,
+  "core reduction + vertex bound (Thms 6-7), K and J": 174,
+  "certificate only": 145
+ }
+}

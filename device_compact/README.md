@@ -1,0 +1,1 @@
+Exact one-excitation Givens circuits; simulated only. These replace the Trotter evolution and use the same preparation and phase masks. See compact_device.py and results/compact_device.json. Do not use the old Trotter calibration to evaluate these circuits.

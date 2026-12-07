@@ -1,0 +1,931 @@
+{
+ "u": 1.1102230246251565e-16,
+ "arb_precision_bits": 128,
+ "delta": 0.05,
+ "cases": [
+  {
+   "graph": "Path-70",
+   "N": 70,
+   "particles_fixed_N": 35,
+   "designs": [
+    {
+     "design": "SparseFFPC",
+     "L": 1,
+     "settings": 9,
+     "time": 0.5499999999999999,
+     "prime_or_field": 3,
+     "max_dU": 9.94317279993014e-15,
+     "max_dm": 5.208828744345896e-16,
+     "max_dA": 1.439185758209774e-14,
+     "rank_float": 208,
+     "columns": 208,
+     "cond_float": 28.785587276864586,
+     "sigma_min_float_estimate": 0.1042188221190521,
+     "sigma_min_exact_design_certified_lower": 0.1041756347399011,
+     "ridge_operator_norm_certified_upper": 0.008218009249762044,
+     "ridge_operator_norm_float_estimate": 0.00821800513357376,
+     "ridge_bias_bound_any_state": 0.06875679836963193,
+     "ridge_bias_bound_fixed_N": 0.04861839837984289,
+     "leakage_gain_float_estimate": 0.2896413136110162,
+     "leakage_gain_certified_upper": 0.2896414584393651,
+     "worst_case_leakage_coordinatewise_certified": {
+      "norm": 1.59062879552786,
+      "max": 0.1387209849939531
+     },
+     "worst_case_leakage_fixed_N_certified": {
+      "norm": 1.5906287955278597,
+      "max": 0.1387209849939531
+     },
+     "worst_case_leakage_float_estimate": {
+      "norm": 1.5906287954681522,
+      "fixed_N_norm": 1.5906287954681522
+     },
+     "joint_leakage_operator_bound_fixed_N": 0.8567709883103082,
+     "joint_leakage_certified_upper_fixed_N": 0.8567709883103082,
+     "joint_leakage_operator_bound_any_state": 0.8567709883103082,
+     "joint_leakage_certified_upper_any_state": 0.8567709883103082,
+     "joint_leakage_lower_float_estimate_fixed_N": 0.7663044076383126,
+     "joint_leakage_lower_float_estimate_any_state": 0.7663044076383126,
+     "joint_leakage_gap_ratio": 1.118055670527599,
+     "estimator_rounding_norm": 2.480472164501692e-11,
+     "budgets": [
+      {
+       "copies": 1000,
+       "hoeffding_norm": 25.835897996406118,
+       "hoeffding_max_coordinate": 2.993112341985099,
+       "total_norm_any_state": 26.761425783110873,
+       "per_edge_rms_any_state": 3.2216970726913017,
+       "total_norm_fixed_N": 26.741287383121083,
+       "per_edge_rms_fixed_N": 3.2192726942287484
+      },
+      {
+       "copies": 10000,
+       "hoeffding_norm": 8.169996183427795,
+       "hoeffding_max_coordinate": 0.9461089492358536,
+       "total_norm_any_state": 9.095523970132543,
+       "per_edge_rms_any_state": 1.0949724124064686,
+       "total_norm_fixed_N": 9.075385570142755,
+       "per_edge_rms_fixed_N": 1.0925480339439155
+      },
+      {
+       "copies": 50000,
+       "hoeffding_norm": 3.6537332371852536,
+       "hoeffding_max_coordinate": 0.4230970546441813,
+       "total_norm_any_state": 4.57926102389,
+       "per_edge_rms_any_state": 0.5512782448634106,
+       "total_norm_fixed_N": 4.559122623900212,
+       "per_edge_rms_fixed_N": 0.5488538664008575
+      }
+     ]
+    },
+    {
+     "design": "SparseFFPC",
+     "L": 2,
+     "settings": 9,
+     "time": 0.5499999999999999,
+     "prime_or_field": 3,
+     "max_dU": 9.94317279993014e-15,
+     "max_dm": 5.208828744345896e-16,
+     "max_dA": 1.439185758209774e-14,
+     "rank_float": 344,
+     "columns": 344,
+     "cond_float": 8.55568033755859,
+     "sigma_min_float_estimate": 0.350644236534913,
+     "sigma_min_exact_design_certified_lower": 0.3506314027611117,
+     "ridge_operator_norm_certified_upper": 2.362849818037325e-05,
+     "ridge_operator_norm_float_estimate": 2.362848398866115e-05,
+     "ridge_bias_bound_any_state": 0.0001976901991455145,
+     "ridge_bias_bound_fixed_N": 0.00013978808038991232,
+     "leakage_gain_float_estimate": 0.020975486414628937,
+     "leakage_gain_certified_upper": 0.020975496903827492,
+     "worst_case_leakage_coordinatewise_certified": {
+      "norm": 0.16083006559918794,
+      "max": 0.014463653318846638
+     },
+     "worst_case_leakage_fixed_N_certified": {
+      "norm": 0.16083006559918794,
+      "max": 0.014463653318846638
+     },
+     "worst_case_leakage_float_estimate": {
+      "norm": 0.16083006558723376,
+      "fixed_N_norm": 0.16083006558723373
+     },
+     "joint_leakage_operator_bound_fixed_N": 0.06204635658660124,
+     "joint_leakage_certified_upper_fixed_N": 0.06204635658660124,
+     "joint_leakage_operator_bound_any_state": 0.06204635658660124,
+     "joint_leakage_certified_upper_any_state": 0.06204635658660124,
+     "joint_leakage_lower_float_estimate_fixed_N": 0.057056119171387434,
+     "joint_leakage_lower_float_estimate_any_state": 0.057056170990455346,
+     "joint_leakage_gap_ratio": 1.087461914474483,
+     "estimator_rounding_norm": 2.072745203745357e-12,
+     "budgets": [
+      {
+       "copies": 1000,
+       "hoeffding_norm": 2.147629548162471,
+       "hoeffding_max_coordinate": 0.18513064340980187,
+       "total_norm_any_state": 2.2098735949502912,
+       "per_edge_rms_any_state": 0.2660375179398064,
+       "total_norm_fixed_N": 2.209815692831536,
+       "per_edge_rms_fixed_N": 0.26603054734384457
+      },
+      {
+       "copies": 10000,
+       "hoeffding_norm": 0.6791376091203951,
+       "hoeffding_max_coordinate": 0.05853211287616394,
+       "total_norm_any_state": 0.741381655908215,
+       "per_edge_rms_any_state": 0.08925186310865067,
+       "total_norm_fixed_N": 0.7413237537894594,
+       "per_edge_rms_fixed_N": 0.0892448925126888
+      },
+      {
+       "copies": 50000,
+       "hoeffding_norm": 0.30371956957629664,
+       "hoeffding_max_coordinate": 0.026177781930171163,
+       "total_norm_any_state": 0.3659636163641163,
+       "per_edge_rms_any_state": 0.044056842154347305,
+       "total_norm_fixed_N": 0.36590571424536067,
+       "per_edge_rms_fixed_N": 0.04404987155838544
+      }
+     ]
+    },
+    {
+     "design": "SparseFFPC",
+     "L": 3,
+     "settings": 25,
+     "time": 0.5499999999999999,
+     "prime_or_field": 5,
+     "max_dU": 9.94317279993014e-15,
+     "max_dm": 2.0710404305742116e-16,
+     "max_dA": 1.439185758209771e-14,
+     "rank_float": 478,
+     "columns": 478,
+     "cond_float": 8.555680337558604,
+     "sigma_min_float_estimate": 0.5844070608915216,
+     "sigma_min_exact_design_certified_lower": 0.5843856712223298,
+     "ridge_operator_norm_certified_upper": 2.3131384340352563e-05,
+     "ridge_operator_norm_float_estimate": 2.313136726849537e-05,
+     "ridge_bias_bound_any_state": 0.00019353104635969282,
+     "ridge_bias_bound_fixed_N": 0.0001368471152510669,
+     "leakage_gain_float_estimate": 0.0030608903605020953,
+     "leakage_gain_certified_upper": 0.0030608918922026317,
+     "worst_case_leakage_coordinatewise_certified": {
+      "norm": 0.01823177609677638,
+      "max": 0.0016522038282431
+     },
+     "worst_case_leakage_fixed_N_certified": {
+      "norm": 0.01823177609677638,
+      "max": 0.0016522038282431
+     },
+     "worst_case_leakage_float_estimate": {
+      "norm": 0.018231776086468213,
+      "fixed_N_norm": 0.018231776086468213
+     },
+     "joint_leakage_operator_bound_fixed_N": 0.009054240320856763,
+     "joint_leakage_certified_upper_fixed_N": 0.009054240320856763,
+     "joint_leakage_operator_bound_any_state": 0.009054240320856763,
+     "joint_leakage_certified_upper_any_state": 0.009054240320856763,
+     "joint_leakage_lower_float_estimate_fixed_N": 0.00857496469874712,
+     "joint_leakage_lower_float_estimate_any_state": 0.00857496469874712,
+     "joint_leakage_gap_ratio": 1.0558924309250706,
+     "estimator_rounding_norm": 5.21335811550278e-12,
+     "budgets": [
+      {
+       "copies": 1000,
+       "hoeffding_norm": 1.9495955421526607,
+       "hoeffding_max_coordinate": 0.16749349695096818,
+       "total_norm_any_state": 1.9588433135250916,
+       "per_edge_rms_any_state": 0.235817023360073,
+       "total_norm_fixed_N": 1.9587866295939829,
+       "per_edge_rms_fixed_N": 0.23581019941667025
+      },
+      {
+       "copies": 10000,
+       "hoeffding_norm": 0.6165162429313218,
+       "hoeffding_max_coordinate": 0.052966094363152715,
+       "total_norm_any_state": 0.625764014303752,
+       "per_edge_rms_any_state": 0.07533313469233265,
+       "total_norm_fixed_N": 0.6257073303726434,
+       "per_edge_rms_fixed_N": 0.07532631074892988
+      },
+      {
+       "copies": 50000,
+       "hoeffding_norm": 0.27571444568544196,
+       "hoeffding_max_coordinate": 0.023687157499735587,
+       "total_norm_any_state": 0.2849622170578719,
+       "per_edge_rms_any_state": 0.03430541959772404,
+       "total_norm_fixed_N": 0.28490553312676326,
+       "per_edge_rms_fixed_N": 0.03429859565432127
+      }
+     ]
+    },
+    {
+     "design": "Gradient D-optimal local phases (L-BFGS, best of 5 starts incl. SparseFFPC)",
+     "L": 3,
+     "settings": 25,
+     "time": 0.5499999999999999,
+     "objective_ffpc": -503.3863765484603,
+     "objective_optimised": -503.38637473313537,
+     "runs": [
+      {
+       "final": -503.38637473313537,
+       "iterations": 8,
+       "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      {
+       "final": -501.5447743631781,
+       "iterations": 300,
+       "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      },
+      {
+       "final": -501.67277340080176,
+       "iterations": 300,
+       "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      },
+      {
+       "final": -501.6147784308216,
+       "iterations": 300,
+       "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      },
+      {
+       "final": -501.5697764143687,
+       "iterations": 300,
+       "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      }
+     ],
+     "grad_norm_at_ffpc": 3.314197002444844e-15,
+     "grad_norm_at_random_start": 9.462038967002131,
+     "rank_float": 478,
+     "columns": 478,
+     "cond_float": 8.555680477718578,
+     "sigma_min_float_estimate": 0.5844070513177091,
+     "sigma_min_exact_design_certified_lower": 0.5843856616481977,
+     "ridge_operator_norm_certified_upper": 2.3131626986398034e-05,
+     "ridge_operator_norm_float_estimate": 2.3131609920730338e-05,
+     "ridge_bias_bound_any_state": 0.00019353307648216125,
+     "ridge_bias_bound_fixed_N": 0.00013684855076443096,
+     "leakage_gain_float_estimate": 0.003060928376241745,
+     "leakage_gain_certified_upper": 0.003060929907961201,
+     "worst_case_leakage_coordinatewise_certified": {
+      "norm": 0.018255938538560793,
+      "max": 0.0016559545899794475
+     },
+     "worst_case_leakage_fixed_N_certified": {
+      "norm": 0.018255938538560793,
+      "max": 0.0016559545899794475
+     },
+     "worst_case_leakage_float_estimate": {
+      "norm": 0.018255938528253007,
+      "fixed_N_norm": 0.018255938528253003
+     },
+     "joint_leakage_operator_bound_fixed_N": 0.009054352772987119,
+     "joint_leakage_certified_upper_fixed_N": 0.009054352772987119,
+     "joint_leakage_operator_bound_any_state": 0.009054352772987119,
+     "joint_leakage_certified_upper_any_state": 0.009054352772987119,
+     "joint_leakage_lower_float_estimate_fixed_N": 0.008574574494682925,
+     "joint_leakage_lower_float_estimate_any_state": 0.008574574495075368,
+     "joint_leakage_gap_ratio": 1.0559535961349107,
+     "estimator_rounding_norm": 5.213353965787398e-12,
+     "budgets": [
+      {
+       "copies": 1000,
+       "hoeffding_norm": 1.9495956003260415,
+       "hoeffding_max_coordinate": 0.16749491310972273,
+       "total_norm_any_state": 1.9588434861807251,
+       "per_edge_rms_any_state": 0.23581704414536875,
+       "total_norm_fixed_N": 1.9587868016550074,
+       "per_edge_rms_fixed_N": 0.23581022013038347
+      },
+      {
+       "copies": 10000,
+       "hoeffding_norm": 0.6165162613273603,
+       "hoeffding_max_coordinate": 0.052966542191871996,
+       "total_norm_any_state": 0.6257641471820432,
+       "per_edge_rms_any_state": 0.0753331506889991,
+       "total_norm_fixed_N": 0.6257074626563255,
+       "per_edge_rms_fixed_N": 0.0753263266740138
+      },
+      {
+       "copies": 50000,
+       "hoeffding_norm": 0.2757144539124004,
+       "hoeffding_max_coordinate": 0.023687357774827302,
+       "total_norm_any_state": 0.28496233976708313,
+       "per_edge_rms_any_state": 0.034305434370177114,
+       "total_norm_fixed_N": 0.2849056552413654,
+       "per_edge_rms_fixed_N": 0.03429861035519183
+      }
+     ]
+    },
+    {
+     "design": "Gradient D-optimal local phases (L-BFGS, best of 4 random starts)",
+     "L": 3,
+     "settings": 25,
+     "time": 0.5499999999999999,
+     "objective_ffpc": -503.3863765484603,
+     "objective_optimised": -501.67277340080176,
+     "runs": [
+      {
+       "final": -503.38637473313537,
+       "iterations": 8,
+       "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      {
+       "final": -501.5447743631781,
+       "iterations": 300,
+       "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      },
+      {
+       "final": -501.67277340080176,
+       "iterations": 300,
+       "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      },
+      {
+       "final": -501.6147784308216,
+       "iterations": 300,
+       "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      },
+      {
+       "final": -501.5697764143687,
+       "iterations": 300,
+       "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      }
+     ],
+     "grad_norm_at_ffpc": 3.314197002444844e-15,
+     "grad_norm_at_random_start": 9.462038967002131,
+     "rank_float": 478,
+     "columns": 478,
+     "cond_float": 8.640810138660783,
+     "sigma_min_float_estimate": 0.5786494460315661,
+     "sigma_min_exact_design_certified_lower": 0.5786278435252331,
+     "ridge_operator_norm_certified_upper": 2.648356021531696e-05,
+     "ridge_operator_norm_float_estimate": 2.6483541488929356e-05,
+     "ridge_bias_bound_any_state": 0.00022157736192463887,
+     "ridge_bias_bound_fixed_N": 0.00015667885517433807,
+     "leakage_gain_float_estimate": 0.031180752103636737,
+     "leakage_gain_certified_upper": 0.031180767695301214,
+     "worst_case_leakage_coordinatewise_certified": {
+      "norm": 0.1511632119359923,
+      "max": 0.022781564609911778
+     },
+     "worst_case_leakage_fixed_N_certified": {
+      "norm": 0.1511632119359923,
+      "max": 0.022781564609911778
+     },
+     "worst_case_leakage_float_estimate": {
+      "norm": 0.15116321192565826,
+      "fixed_N_norm": 0.15116321192565826
+     },
+     "joint_leakage_operator_bound_fixed_N": 0.0922339546918486,
+     "joint_leakage_certified_upper_fixed_N": 0.0922339546918486,
+     "joint_leakage_operator_bound_any_state": 0.0922339546918486,
+     "joint_leakage_certified_upper_any_state": 0.0922339546918486,
+     "joint_leakage_lower_float_estimate_fixed_N": 0.07082671591378775,
+     "joint_leakage_lower_float_estimate_any_state": 0.07082671618671417,
+     "joint_leakage_gap_ratio": 1.302248078311556,
+     "estimator_rounding_norm": 5.207768363776477e-12,
+     "budgets": [
+      {
+       "copies": 1000,
+       "hoeffding_norm": 1.9285316876296918,
+       "hoeffding_max_coordinate": 0.17180759773505747,
+       "total_norm_any_state": 2.020987219688674,
+       "per_edge_rms_any_state": 0.24329827051765784,
+       "total_norm_fixed_N": 2.0209223211819234,
+       "per_edge_rms_fixed_N": 0.2432904576555587
+      },
+      {
+       "copies": 10000,
+       "hoeffding_norm": 0.6098552672718197,
+       "hoeffding_max_coordinate": 0.05433033281647676,
+       "total_norm_any_state": 0.702310799330801,
+       "per_edge_rms_any_state": 0.08454828470878695,
+       "total_norm_fixed_N": 0.7022459008240507,
+       "per_edge_rms_fixed_N": 0.08454047184668782
+      },
+      {
+       "copies": 50000,
+       "hoeffding_norm": 0.2727355668112183,
+       "hoeffding_max_coordinate": 0.024297263483565926,
+       "total_norm_any_state": 0.3651910988701995,
+       "per_edge_rms_any_state": 0.043963841976818456,
+       "total_norm_fixed_N": 0.36512620036344917,
+       "per_edge_rms_fixed_N": 0.043956029114719325
+      }
+     ]
+    },
+    {
+     "design": "Gradient A-optimal local phases (L-BFGS, best of 5 starts incl. SparseFFPC)",
+     "L": 3,
+     "settings": 25,
+     "time": 0.5499999999999999,
+     "objective_ffpc": 398.5185439594406,
+     "objective_optimised": 398.51854652957286,
+     "runs": [
+      {
+       "final": 398.51854652957286,
+       "iterations": 10,
+       "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      {
+       "final": 401.13172976863075,
+       "iterations": 300,
+       "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      },
+      {
+       "final": 401.16969808121524,
+       "iterations": 300,
+       "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      },
+      {
+       "final": 401.19749549889485,
+       "iterations": 300,
+       "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      },
+      {
+       "final": 401.0708930353594,
+       "iterations": 300,
+       "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      }
+     ],
+     "grad_norm_at_ffpc": 7.279607522851142e-15,
+     "grad_norm_at_random_start": 43.77203801926,
+     "rank_float": 478,
+     "columns": 478,
+     "cond_float": 8.555680375706904,
+     "sigma_min_float_estimate": 0.5844070582857513,
+     "sigma_min_exact_design_certified_lower": 0.5843856686164861,
+     "ridge_operator_norm_certified_upper": 2.313149936319124e-05,
+     "ridge_operator_norm_float_estimate": 2.3131482297576065e-05,
+     "ridge_bias_bound_any_state": 0.00019353200870980542,
+     "ridge_bias_bound_fixed_N": 0.00013684779573535738,
+     "leakage_gain_float_estimate": 0.0030609380741923246,
+     "leakage_gain_certified_upper": 0.0030609396059166254,
+     "worst_case_leakage_coordinatewise_certified": {
+      "norm": 0.018249273902202,
+      "max": 0.0016564419982745947
+     },
+     "worst_case_leakage_fixed_N_certified": {
+      "norm": 0.018249273902202,
+      "max": 0.0016564419982745947
+     },
+     "worst_case_leakage_float_estimate": {
+      "norm": 0.018249273891894725,
+      "fixed_N_norm": 0.018249273891894725
+     },
+     "joint_leakage_operator_bound_fixed_N": 0.00905438145992613,
+     "joint_leakage_certified_upper_fixed_N": 0.00905438145992613,
+     "joint_leakage_operator_bound_any_state": 0.00905438145992613,
+     "joint_leakage_certified_upper_any_state": 0.00905438145992613,
+     "joint_leakage_lower_float_estimate_fixed_N": 0.008574711440370805,
+     "joint_leakage_lower_float_estimate_any_state": 0.008574711440370805,
+     "joint_leakage_gap_ratio": 1.0559400771548977,
+     "estimator_rounding_norm": 5.21335927973969e-12,
+     "budgets": [
+      {
+       "copies": 1000,
+       "hoeffding_norm": 1.9495957054533695,
+       "hoeffding_max_coordinate": 0.16749384298355657,
+       "total_norm_any_state": 1.9588436189272196,
+       "per_edge_rms_any_state": 0.23581706012616874,
+       "total_norm_fixed_N": 1.9587869347142453,
+       "per_edge_rms_fixed_N": 0.2358102361488333
+      },
+      {
+       "copies": 10000,
+       "hoeffding_norm": 0.6165162945715403,
+       "hoeffding_max_coordinate": 0.052966203788265116,
+       "total_norm_any_state": 0.62576420804539,
+       "per_edge_rms_any_state": 0.07533315801608502,
+       "total_norm_fixed_N": 0.6257075238324156,
+       "per_edge_rms_fixed_N": 0.0753263340387496
+      },
+      {
+       "copies": 50000,
+       "hoeffding_norm": 0.2757144687796498,
+       "hoeffding_max_coordinate": 0.023687206436133538,
+       "total_norm_any_state": 0.28496238225349924,
+       "per_edge_rms_any_state": 0.03430543948494057,
+       "total_norm_fixed_N": 0.2849056980405248,
+       "per_edge_rms_fixed_N": 0.03429861550760514
+      }
+     ]
+    },
+    {
+     "design": "Gradient A-optimal local phases (L-BFGS, best of 4 random starts)",
+     "L": 3,
+     "settings": 25,
+     "time": 0.5499999999999999,
+     "objective_ffpc": 398.5185439594406,
+     "objective_optimised": 401.0708930353594,
+     "runs": [
+      {
+       "final": 398.51854652957286,
+       "iterations": 10,
+       "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      {
+       "final": 401.13172976863075,
+       "iterations": 300,
+       "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      },
+      {
+       "final": 401.16969808121524,
+       "iterations": 300,
+       "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      },
+      {
+       "final": 401.19749549889485,
+       "iterations": 300,
+       "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      },
+      {
+       "final": 401.0708930353594,
+       "iterations": 300,
+       "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+      }
+     ],
+     "grad_norm_at_ffpc": 7.279607522851142e-15,
+     "grad_norm_at_random_start": 43.77203801926,
+     "rank_float": 478,
+     "columns": 478,
+     "cond_float": 8.57933886569588,
+     "sigma_min_float_estimate": 0.5827954902203811,
+     "sigma_min_exact_design_certified_lower": 0.5827740414012713,
+     "ridge_operator_norm_certified_upper": 3.210275098117242e-05,
+     "ridge_operator_norm_float_estimate": 3.210272935048427e-05,
+     "ridge_bias_bound_any_state": 0.0002685908848772455,
+     "ridge_bias_bound_fixed_N": 0.0001899224360615956,
+     "leakage_gain_float_estimate": 0.03443148311565566,
+     "leakage_gain_certified_upper": 0.034431500332705034,
+     "worst_case_leakage_coordinatewise_certified": {
+      "norm": 0.14713229029662503,
+      "max": 0.025589646381923625
+     },
+     "worst_case_leakage_fixed_N_certified": {
+      "norm": 0.14713229029662503,
+      "max": 0.025589646381923625
+     },
+     "worst_case_leakage_float_estimate": {
+      "norm": 0.14713229028617528,
+      "fixed_N_norm": 0.14713229028617528
+     },
+     "joint_leakage_operator_bound_fixed_N": 0.10184975151005202,
+     "joint_leakage_certified_upper_fixed_N": 0.10184975151005202,
+     "joint_leakage_operator_bound_any_state": 0.10184975151005202,
+     "joint_leakage_certified_upper_any_state": 0.10184975151005202,
+     "joint_leakage_lower_float_estimate_fixed_N": 0.071588674395803,
+     "joint_leakage_lower_float_estimate_any_state": 0.071588674395803,
+     "joint_leakage_gap_ratio": 1.422707605213362,
+     "estimator_rounding_norm": 5.374713154180906e-12,
+     "budgets": [
+      {
+       "copies": 1000,
+       "hoeffding_norm": 1.9884584043713738,
+       "hoeffding_max_coordinate": 0.19121607668553212,
+       "total_norm_any_state": 2.0905767467716787,
+       "per_edge_rms_any_state": 0.2516758651013806,
+       "total_norm_fixed_N": 2.090498078322863,
+       "per_edge_rms_fixed_N": 0.25166639453305906
+      },
+      {
+       "copies": 10000,
+       "hoeffding_norm": 0.6288057590317657,
+       "hoeffding_max_coordinate": 0.06046783275677019,
+       "total_norm_any_state": 0.73092410143207,
+       "per_edge_rms_any_state": 0.08799292149184905,
+       "total_norm_fixed_N": 0.7308454329832543,
+       "per_edge_rms_fixed_N": 0.08798345092352744
+      },
+      {
+       "copies": 50000,
+       "hoeffding_norm": 0.2812104843676761,
+       "hoeffding_max_coordinate": 0.02704203689924533,
+       "total_norm_any_state": 0.38332882676798025,
+       "per_edge_rms_any_state": 0.04614736782283034,
+       "total_norm_fixed_N": 0.3832501583191646,
+       "per_edge_rms_fixed_N": 0.04613789725450874
+      }
+     ]
+    },
+    {
+     "design": "SparseFFPC",
+     "L": 4,
+     "settings": 25,
+     "time": 0.5499999999999999,
+     "prime_or_field": 5,
+     "max_dU": 9.94317279993014e-15,
+     "max_dm": 2.0710404305742116e-16,
+     "max_dA": 1.4391857582097713e-14,
+     "rank_float": 610,
+     "columns": 610,
+     "cond_float": 27.860647965404283,
+     "sigma_min_float_estimate": 0.17946459846191318,
+     "sigma_min_exact_design_certified_lower": 0.1793949330637674,
+     "ridge_operator_norm_certified_upper": 2.2314021842980238e-05,
+     "ridge_operator_norm_float_estimate": 2.231400526307594e-05,
+     "ridge_bias_bound_any_state": 0.00018669250107229796,
+     "ridge_bias_bound_fixed_N": 0.00013201153350489867,
+     "leakage_gain_float_estimate": 0.00033548575442175174,
+     "leakage_gain_certified_upper": 0.00033548592331688725,
+     "worst_case_leakage_coordinatewise_certified": {
+      "norm": 0.0018896008847112094,
+      "max": 0.00017351023058874781
+     },
+     "worst_case_leakage_fixed_N_certified": {
+      "norm": 0.0018896008847112094,
+      "max": 0.00017351023058874781
+     },
+     "worst_case_leakage_float_estimate": {
+      "norm": 0.0018896008751965727,
+      "fixed_N_norm": 0.0018896008751965725
+     },
+     "joint_leakage_operator_bound_fixed_N": 0.000992380744224773,
+     "joint_leakage_certified_upper_fixed_N": 0.000992380744224773,
+     "joint_leakage_operator_bound_any_state": 0.000992380744224773,
+     "joint_leakage_certified_upper_any_state": 0.000992380744224773,
+     "joint_leakage_lower_float_estimate_fixed_N": 0.0009184439935649087,
+     "joint_leakage_lower_float_estimate_any_state": 0.0009184439935911094,
+     "joint_leakage_gap_ratio": 1.0805021875889038,
+     "estimator_rounding_norm": 4.969243805463526e-12,
+     "budgets": [
+      {
+       "copies": 1000,
+       "hoeffding_norm": 1.8584725768079682,
+       "hoeffding_max_coordinate": 0.15933626557826744,
+       "total_norm_any_state": 1.8596516500582352,
+       "per_edge_rms_any_state": 0.22387575033461898,
+       "total_norm_fixed_N": 1.859596969090668,
+       "per_edge_rms_fixed_N": 0.22386916751969085
+      },
+      {
+       "copies": 10000,
+       "hoeffding_norm": 0.5877006311675399,
+       "hoeffding_max_coordinate": 0.0503865513092811,
+       "total_norm_any_state": 0.5888797044178065,
+       "per_edge_rms_any_state": 0.07089278558123324,
+       "total_norm_fixed_N": 0.588825023450239,
+       "per_edge_rms_fixed_N": 0.07088620276630508
+      },
+      {
+       "copies": 50000,
+       "hoeffding_norm": 0.2628277123420303,
+       "hoeffding_max_coordinate": 0.022533550775866718,
+       "total_norm_any_state": 0.26400678559229673,
+       "per_edge_rms_any_state": 0.0317826821039604,
+       "total_norm_fixed_N": 0.2639521046247293,
+       "per_edge_rms_fixed_N": 0.031776099289032245
+      }
+     ]
+    },
+    {
+     "design": "SparseFFPC",
+     "L": 5,
+     "settings": 49,
+     "time": 0.5499999999999999,
+     "prime_or_field": 7,
+     "max_dU": 9.94317279993014e-15,
+     "max_dm": 1.9038627008692964e-16,
+     "max_dA": 1.439185758209771e-14,
+     "rank_float": 740,
+     "columns": 740,
+     "cond_float": 128.92280598690468,
+     "sigma_min_float_estimate": 0.05429605682574914,
+     "sigma_min_exact_design_certified_lower": 0.05384293317472742,
+     "ridge_operator_norm_certified_upper": 2.268197417950652e-05,
+     "ridge_operator_norm_float_estimate": 2.2681952689596444e-05,
+     "ridge_bias_bound_any_state": 0.00018977101118871148,
+     "ridge_bias_bound_fixed_N": 0.00013418836888416606,
+     "leakage_gain_float_estimate": 2.984591592140391e-05,
+     "leakage_gain_certified_upper": 2.984593196453997e-05,
+     "worst_case_leakage_coordinatewise_certified": {
+      "norm": 0.00016499533386586727,
+      "max": 1.5320190468268997e-05
+     },
+     "worst_case_leakage_fixed_N_certified": {
+      "norm": 0.00016499533386586727,
+      "max": 1.5320190468268997e-05
+     },
+     "worst_case_leakage_float_estimate": {
+      "norm": 0.00016499532462278463,
+      "fixed_N_norm": 0.00016499532462278466
+     },
+     "joint_leakage_operator_bound_fixed_N": 8.82854573515908e-05,
+     "joint_leakage_certified_upper_fixed_N": 8.82854573515908e-05,
+     "joint_leakage_operator_bound_any_state": 8.82854573515908e-05,
+     "joint_leakage_certified_upper_any_state": 8.82854573515908e-05,
+     "joint_leakage_lower_float_estimate_fixed_N": 8.303439226607037e-05,
+     "joint_leakage_lower_float_estimate_any_state": 8.303439226607037e-05,
+     "joint_leakage_gap_ratio": 1.0632396401324193,
+     "estimator_rounding_norm": 9.704548433386089e-12,
+     "budgets": [
+      {
+       "copies": 1000,
+       "hoeffding_norm": 1.856460836265651,
+       "hoeffding_max_coordinate": 0.1593444634710486,
+       "total_norm_any_state": 1.8567388927438966,
+       "per_edge_rms_any_state": 0.22352509556050051,
+       "total_norm_fixed_N": 1.856683310101592,
+       "per_edge_rms_fixed_N": 0.22351840419668992
+      },
+      {
+       "copies": 10000,
+       "hoeffding_norm": 0.5868961526585911,
+       "hoeffding_max_coordinate": 0.05037447794935167,
+       "total_norm_any_state": 0.5871742091368362,
+       "per_edge_rms_any_state": 0.07068746807689988,
+       "total_norm_fixed_N": 0.5871186264945316,
+       "per_edge_rms_fixed_N": 0.07068077671308928
+      },
+      {
+       "copies": 50000,
+       "hoeffding_norm": 0.2624677307650089,
+       "hoeffding_max_coordinate": 0.022527440938737615,
+       "total_norm_any_state": 0.26274578724325387,
+       "per_edge_rms_any_state": 0.03163087574197113,
+       "total_norm_fixed_N": 0.26269020460094933,
+       "per_edge_rms_fixed_N": 0.03162418437816054
+      }
+     ]
+    }
+   ],
+   "max_|H_float - H_exact|": 1.0325211944988622e-14,
+   "gradient_check_rel_error": {
+    "D": 2.3194339946500065e-07,
+    "A": 7.143760620586921e-09
+   }
+  },
+  {
+   "graph": "Square-8x8",
+   "N": 64,
+   "particles_fixed_N": 32,
+   "designs": [
+    {
+     "design": "SparseFFPC",
+     "L": 3,
+     "settings": 81,
+     "time": 0.39999999999999997,
+     "prime_or_field": 9,
+     "max_dU": 8.83918089299384e-15,
+     "max_dm": 5.208828744345896e-16,
+     "max_dA": 1.4022241243732612e-14,
+     "rank_float": 1172,
+     "columns": 1172,
+     "cond_float": 25.45987134843956,
+     "sigma_min_float_estimate": 0.3534974657502188,
+     "sigma_min_exact_design_certified_lower": 0.3533828766329005,
+     "ridge_operator_norm_certified_upper": 8.60848336367787e-05,
+     "ridge_operator_norm_float_estimate": 8.608475949491439e-05,
+     "ridge_bias_bound_any_state": 0.00068867866909423,
+     "ridge_bias_bound_fixed_N": 0.00048696935697505647,
+     "leakage_gain_float_estimate": 0.005407382404164479,
+     "leakage_gain_certified_upper": 0.005407385112240712,
+     "worst_case_leakage_coordinatewise_certified": {
+      "norm": 0.04027805928564949,
+      "max": 0.0046397088400972186
+     },
+     "worst_case_leakage_fixed_N_certified": {
+      "norm": 0.04027805928564949,
+      "max": 0.0046397088400972186
+     },
+     "worst_case_leakage_float_estimate": {
+      "norm": 0.0402780592530418,
+      "fixed_N_norm": 0.0402780592530418
+     },
+     "joint_leakage_operator_bound_fixed_N": 0.01529439472541036,
+     "joint_leakage_certified_upper_fixed_N": 0.01529439472541036,
+     "joint_leakage_operator_bound_any_state": 0.01529439472541036,
+     "joint_leakage_certified_upper_any_state": 0.01529439472541036,
+     "joint_leakage_lower_float_estimate_fixed_N": 0.012737938337329799,
+     "joint_leakage_lower_float_estimate_any_state": 0.012737938337329799,
+     "joint_leakage_gap_ratio": 1.200696244586819,
+     "estimator_rounding_norm": 4.03355369945241e-11,
+     "budgets": [
+      {
+       "copies": 1000,
+       "hoeffding_norm": 5.282840131480651,
+       "hoeffding_max_coordinate": 0.4151106551920581,
+       "total_norm_any_state": 5.298823204915494,
+       "per_edge_rms_any_state": 0.5006917300537372,
+       "total_norm_fixed_N": 5.298621495603374,
+       "per_edge_rms_fixed_N": 0.5006726703152731
+      },
+      {
+       "copies": 10000,
+       "hoeffding_norm": 1.6693845420827884,
+       "hoeffding_max_coordinate": 0.13111821895317752,
+       "total_norm_any_state": 1.6853676155176291,
+       "per_edge_rms_any_state": 0.15925227065648467,
+       "total_norm_fixed_N": 1.68516590620551,
+       "per_edge_rms_fixed_N": 0.15923321091802062
+      },
+      {
+       "copies": 50000,
+       "hoeffding_norm": 0.7465655954707091,
+       "hoeffding_max_coordinate": 0.05863644796292297,
+       "total_norm_any_state": 0.7625486689055495,
+       "per_edge_rms_any_state": 0.07205407644669343,
+       "total_norm_fixed_N": 0.7623469595934304,
+       "per_edge_rms_fixed_N": 0.07203501670822939
+      }
+     ]
+    }
+   ],
+   "max_|H_float - H_exact|": 9.074837440246287e-15
+  }
+ ],
+ "adaptive_L": {
+  "1000": {
+   "per_L": [
+    [
+     1,
+     9,
+     3.2216970726913017
+    ],
+    [
+     2,
+     9,
+     0.2660375179398064
+    ],
+    [
+     3,
+     25,
+     0.235817023360073
+    ],
+    [
+     4,
+     25,
+     0.22387575033461898
+    ],
+    [
+     5,
+     49,
+     0.22352509556050051
+    ]
+   ],
+   "chosen_L": 5,
+   "certified_per_edge": 0.22352509556050051
+  },
+  "10000": {
+   "per_L": [
+    [
+     1,
+     9,
+     1.0949724124064686
+    ],
+    [
+     2,
+     9,
+     0.08925186310865067
+    ],
+    [
+     3,
+     25,
+     0.07533313469233265
+    ],
+    [
+     4,
+     25,
+     0.07089278558123324
+    ],
+    [
+     5,
+     49,
+     0.07068746807689988
+    ]
+   ],
+   "chosen_L": 5,
+   "certified_per_edge": 0.07068746807689988
+  },
+  "50000": {
+   "per_L": [
+    [
+     1,
+     9,
+     0.5512782448634106
+    ],
+    [
+     2,
+     9,
+     0.044056842154347305
+    ],
+    [
+     3,
+     25,
+     0.03430541959772404
+    ],
+    [
+     4,
+     25,
+     0.0317826821039604
+    ],
+    [
+     5,
+     49,
+     0.03163087574197113
+    ]
+   ],
+   "chosen_L": 5,
+   "certified_per_edge": 0.03163087574197113
+  }
+ },
+ "elapsed_s": 199.00300550460815
+}

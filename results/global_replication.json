@@ -1,0 +1,58 @@
+{
+  "metric": "unit Hilbert-Schmidt real coordinate variance times copies, reference covariance I/2",
+  "geometry": "system y=0, N by N+10, empty ancillas",
+  "results": [
+    {
+      "n": 10,
+      "ancilla_sites": 190,
+      "total_sites": 200,
+      "Kiser_global": {
+        "rank": 100,
+        "columns": 100,
+        "condition_information": 1719.0115812674176,
+        "average_offdiag_variance": 36.03370812654769,
+        "max_coordinate_offdiag_variance": 130.66404716357033,
+        "average_all_variance": 33.80709481841591,
+        "worst_all_variance": 429.7528953168575,
+        "middle_imag_variance": 33.40507419617127,
+        "long_imag_variance": 45.03847024166557
+      },
+      "QFP_full": {
+        "settings": 121,
+        "time": 4.958333333333333,
+        "average_offdiag_variance": 2.7557235307877246,
+        "max_coordinate_offdiag_variance": 4.21317248940129,
+        "middle_imag_variance": 2.1556857180594147,
+        "long_imag_variance": 2.3199954425318787,
+        "allocation_factor_at_10000": 1.000033658935194,
+        "diagonal_recovery_not_evaluated": true
+      }
+    },
+    {
+      "n": 20,
+      "ancilla_sites": 580,
+      "total_sites": 600,
+      "Kiser_global": {
+        "rank": 400,
+        "columns": 400,
+        "condition_information": 5619.07788548492,
+        "average_offdiag_variance": 86.86307915084124,
+        "max_coordinate_offdiag_variance": 381.05123642564126,
+        "average_all_variance": 84.73784776639827,
+        "worst_all_variance": 1404.769471371255,
+        "middle_imag_variance": 50.233357843228625,
+        "long_imag_variance": 119.48217985241928
+      },
+      "QFP_full": {
+        "settings": 529,
+        "time": 8.016666666666666,
+        "average_offdiag_variance": 5.497732789461587,
+        "max_coordinate_offdiag_variance": 9.879967473258343,
+        "middle_imag_variance": 3.60842910813875,
+        "long_imag_variance": 7.100584573711594,
+        "allocation_factor_at_10000": 1.000254718578601,
+        "diagonal_recovery_not_evaluated": true
+      }
+    }
+  ]
+}

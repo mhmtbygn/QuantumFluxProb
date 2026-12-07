@@ -1,0 +1,22 @@
+{'graph': 'K5', 'test': 'negative control below a', 'm': 2, 'map': 'K', 'full_rank': False}
+{'graph': 'K_{4,4}', 'test': 'negative control below a', 'm': 2, 'map': 'K', 'full_rank': False}
+{'graph': 'octahedron', 'test': 'negative control below a', 'm': 1, 'map': 'J', 'full_rank': False}
+{'graph': 'icosahedron (planar, 5-regular)', 'N': 12, 'E': 30, 'Delta': 5, 'a': 3, 'q': 5, 'K_full_rank_at_a': True, 'J_full_rank_at_a_minus_1': True}
+{'graph': 'K6', 'N': 6, 'E': 15, 'Delta': 5, 'a': 3, 'q': 5, 'K_full_rank_at_a': True, 'J_full_rank_at_a_minus_1': True}
+{'graph': 'K7', 'N': 7, 'E': 21, 'Delta': 6, 'a': 4, 'q': 6, 'K_full_rank_at_a': True, 'J_full_rank_at_a_minus_1': True}
+{'graph': 'random 5-regular N=12', 'N': 12, 'E': 30, 'Delta': 5, 'a': 3, 'q': 5, 'K_full_rank_at_a': True, 'J_full_rank_at_a_minus_1': True}
+{'graph': 'random 5-regular N=20', 'N': 20, 'E': 50, 'Delta': 5, 'a': 3, 'q': 5, 'K_full_rank_at_a': True, 'J_full_rank_at_a_minus_1': True}
+{'graph': 'random 6-regular N=14', 'N': 14, 'E': 42, 'Delta': 6, 'a': 4, 'q': 6, 'K_full_rank_at_a': True, 'J_full_rank_at_a_minus_1': True}
+{'graph': 'K_{5,5}', 'N': 10, 'E': 25, 'Delta': 5, 'a': 3, 'q': 5, 'K_full_rank_at_a': True, 'J_full_rank_at_a_minus_1': True}
+{'graph': 'K_{6,6}', 'N': 12, 'E': 36, 'Delta': 6, 'a': 4, 'q': 6, 'K_full_rank_at_a': True, 'J_full_rank_at_a_minus_1': True}
+{'graph': 'hypercube Q5', 'N': 32, 'E': 80, 'Delta': 5, 'a': 3, 'q': 5, 'K_full_rank_at_a': True, 'J_full_rank_at_a_minus_1': True}
+{'graph': 'K_{3,3,3}', 'N': 9, 'E': 27, 'Delta': 6, 'a': 4, 'q': 6, 'K_full_rank_at_a': True, 'J_full_rank_at_a_minus_1': True}
+{'graph': 'Delaunay planar N=12', 'N': 12, 'E': 24, 'Delta': 6, 'a': 3, 'q': 3, 'K_full_rank_at_a': True, 'J_full_rank_at_a_minus_1': True}
+{'graph': 'Delaunay planar N=20', 'N': 20, 'E': 49, 'Delta': 7, 'a': 3, 'q': 3, 'K_full_rank_at_a': True, 'J_full_rank_at_a_minus_1': True}
+{'graph': 'Delaunay planar N=30', 'N': 30, 'E': 80, 'Delta': 8, 'a': 3, 'q': 4, 'K_full_rank_at_a': True, 'J_full_rank_at_a_minus_1': True}
+{'graph': 'Delta=4,a=2,q=3 gnm seed 123', 'N': 9, 'E': 13, 'Delta': 4, 'a': 2, 'q': 3, 'K_full_rank_at_a': True, 'J_full_rank_at_a_minus_1': True}
+{'graph': 'Delta=4,a=2,q=3 gnm seed 153', 'N': 9, 'E': 13, 'Delta': 4, 'a': 2, 'q': 3, 'K_full_rank_at_a': True, 'J_full_rank_at_a_minus_1': True}
+{'graph': 'Delta=4,a=2,q=3 gnm seed 154', 'N': 9, 'E': 13, 'Delta': 4, 'a': 2, 'q': 3, 'K_full_rank_at_a': True, 'J_full_rank_at_a_minus_1': True}
+{'graph': 'Delta=4,a=2,q=3 gnm seed 173', 'N': 9, 'E': 13, 'Delta': 4, 'a': 2, 'q': 3, 'K_full_rank_at_a': True, 'J_full_rank_at_a_minus_1': True}
+{'graph': 'Delta=4,a=2,q=3 gnm seed 204', 'N': 9, 'E': 13, 'Delta': 4, 'a': 2, 'q': 3, 'K_full_rank_at_a': True, 'J_full_rank_at_a_minus_1': True}
+{'graph': 'Delta=4,a=2,q=3 gnm seed 242', 'N': 9, 'E': 13, 'Delta': 4, 'a': 2, 'q': 3, 'K_full_rank_at_a': True, 'J_full_rank_at_a_minus_1': True}
